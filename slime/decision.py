@@ -96,15 +96,16 @@ class SearchLimit(RuntimeError):
     """A result is not certified within the requested search budget."""
 
 
-def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned"] = "optimal",
+def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned", "rank_first"] = "optimal",
           *, max_states: int | None = None, work: Work | None = None) -> Plan:
     """Return a policy tree and its actual expected net utility.
 
     Each query is available once. Tie order: STOP, acts, queries in input order.
     Myopic ranks by one-step value, then replans after each observation.
+    rank_first defers recursion until the final one-step winner is known.
     Optimal is exponential and intended only for small reference problems.
     """
-    if mode not in ("stop", "myopic", "optimal", "pruned"):
+    if mode not in ("stop", "myopic", "optimal", "pruned", "rank_first"):
         raise ValueError("unknown planning mode")
     if max_states is not None and (type(max_states) is not int or max_states < 0):
         raise ValueError("invalid state limit")
@@ -134,6 +135,11 @@ def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned"]
             if mass:
                 yield yes, mass, tuple(p / mass for p in joint)
 
+    def build_plan(query, branches, net):
+        return Plan(query.name, net,
+                    query.fee + sum(p * plan.fees for _, p, plan in branches),
+                    1 + sum(p * plan.probes for _, p, plan in branches), branches)
+
     @cache
     def visit(belief, budget, remaining):
         if max_states is not None and stats.states - initial >= max_states:
@@ -143,6 +149,10 @@ def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned"]
         if mode == "stop":
             return best
         best_score = best.value
+        # Historical myopic mode immediately expands each transient leader.
+        # Keep one pending winner instead in rank_first. No extra terminal
+        # evaluations or posterior calculations are needed to expand it.
+        winner = None
         for i, query in enumerate(remaining):
             if not _fits(query, budget):
                 continue
@@ -152,9 +162,13 @@ def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned"]
                 continue
             rest = remaining[:i] + remaining[i+1:]
             paths = list(outcomes(belief, query))
-            if mode == "myopic":
+            if mode in ("myopic", "rank_first"):
                 score = sum(p * terminal(b, after).value for _, p, b in paths) - query.fee
                 if score <= best_score:
+                    continue
+                if mode == "rank_first":
+                    best_score = score
+                    winner = query, after, rest, paths
                     continue
             branches = tuple((yes, p, visit(b, after, rest)) for yes, p, b in paths)
             net = sum(p * plan.value for _, p, plan in branches) - query.fee
@@ -162,9 +176,12 @@ def solve(problem: Problem, mode: Literal["stop", "myopic", "optimal", "pruned"]
                 score = net
             if score > best_score:
                 best_score = score
-                best = Plan(query.name, net,
-                            query.fee + sum(p * plan.fees for _, p, plan in branches),
-                            1 + sum(p * plan.probes for _, p, plan in branches), branches)
+                best = build_plan(query, branches, net)
+        if winner is not None:
+            query, after, rest, paths = winner
+            branches = tuple((yes, p, visit(b, after, rest)) for yes, p, b in paths)
+            net = sum(p * plan.value for _, p, plan in branches) - query.fee
+            best = build_plan(query, branches, net)
         return best
 
     try:

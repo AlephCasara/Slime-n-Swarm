@@ -10,6 +10,7 @@ from .feedback import validate_request
 
 BASELINES = ("uniform", "greedy", "ucb", "thompson", "base", "window", "periodic")
 POLICIES = (*BASELINES, "cut_only", "adaptive")
+DIAGNOSTICS = ("fresh", "strict")
 
 
 @dataclass(frozen=True)
@@ -31,7 +32,7 @@ class Controller:
     def __init__(self, arms: int, policy: str = "adaptive"):
         if type(arms) is not int or arms <= 0:
             raise ValueError("Número de braços inválido")
-        if policy not in POLICIES or policy == "thompson":
+        if policy not in POLICIES + DIAGNOSTICS or policy == "thompson":
             raise ValueError("Política inválida ou requer construtor Thompson")
         self.policy = policy
         self.choices: list[int | None] = []
@@ -74,10 +75,15 @@ class Controller:
             # Comparações estritas exatas contra 1/5 e 4/5 * sqrt(1/n + 1/m).
             # O arredondamento de 32/40 - 24/40 dava um falso alarme.
             delta = abs(k*m - h*n)
-            if 5*delta > n*m and 25*delta*delta > 16*n*m*(n+m):
+            if self.policy == "strict":
+                crossed = 10*delta > 3*n*m and 25*delta*delta > 49*n*m*(n+m)
+                limit = max(0.30, 2.8 * sqrt(0.25 * (1/n + 1/m)))
+            else:
+                crossed = 5*delta > n*m and 25*delta*delta > 16*n*m*(n+m)
                 limit = max(0.20, 1.6 * sqrt(0.25 * (1/n + 1/m)))
+            if crossed:
                 self.changes.append(Change(t, arm, (h, m), (k, n), limit))
-                self._forget_before(t - 40)
+                self._forget_before(t if self.policy in DIAGNOSTICS else t - 40)
                 if self.policy == "adaptive":
                     self.recovery_until = t + 32
                 return
@@ -97,7 +103,7 @@ class Controller:
                 arm = self.choices[i]
                 self.seen[arm] += 1
                 self.wins[arm] += value
-        if self.policy in ("adaptive", "cut_only"):
+        if self.policy in ("adaptive", "cut_only") + DIAGNOSTICS:
             self._monitor(t, order)
         recovery = t < self.recovery_until
         self.recovery_steps += recovery

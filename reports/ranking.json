@@ -1,0 +1,733 @@
+{
+  "design": {
+    "post_hoc": true,
+    "seeds": [
+      63000,
+      63001,
+      63002,
+      63003,
+      63004,
+      63005,
+      63006,
+      63007,
+      63008,
+      63009,
+      63010,
+      63011,
+      63012,
+      63013,
+      63014,
+      63015,
+      63016,
+      63017,
+      63018,
+      63019,
+      63020,
+      63021,
+      63022,
+      63023,
+      63024,
+      63025,
+      63026,
+      63027,
+      63028,
+      63029,
+      63030,
+      63031,
+      63032,
+      63033,
+      63034,
+      63035,
+      63036,
+      63037,
+      63038,
+      63039,
+      63040,
+      63041,
+      63042,
+      63043,
+      63044,
+      63045,
+      63046,
+      63047,
+      63048,
+      63049,
+      63050,
+      63051,
+      63052,
+      63053,
+      63054,
+      63055,
+      63056,
+      63057,
+      63058,
+      63059,
+      63060,
+      63061,
+      63062,
+      63063,
+      63064,
+      63065,
+      63066,
+      63067,
+      63068,
+      63069,
+      63070,
+      63071,
+      63072,
+      63073,
+      63074,
+      63075,
+      63076,
+      63077,
+      63078,
+      63079,
+      63080,
+      63081,
+      63082,
+      63083,
+      63084,
+      63085,
+      63086,
+      63087,
+      63088,
+      63089,
+      63090,
+      63091,
+      63092,
+      63093,
+      63094,
+      63095,
+      63096,
+      63097,
+      63098,
+      63099,
+      63100,
+      63101,
+      63102,
+      63103,
+      63104,
+      63105,
+      63106,
+      63107,
+      63108,
+      63109,
+      63110,
+      63111,
+      63112,
+      63113,
+      63114,
+      63115,
+      63116,
+      63117,
+      63118,
+      63119,
+      63120,
+      63121,
+      63122,
+      63123,
+      63124,
+      63125,
+      63126,
+      63127
+    ],
+    "instances_per_order": 768,
+    "search_limit": 32,
+    "price": "1/100",
+    "families": [
+      "dominance",
+      "complement",
+      "resources",
+      "strong",
+      "decoy",
+      "noisy"
+    ],
+    "substitution": "replace myopic in the direct baseline, size and adaptive"
+  },
+  "original": {
+    "myopic": {
+      "unbounded": {
+        "mean_states": 2.8203125,
+        "mean_search_units": 20.39713542,
+        "mean_value": 5.38068637,
+        "mean_net": 5.17671502,
+        "exhausted": 0
+      },
+      "capped": {
+        "myopic": {
+          "mean_states": 2.80859375,
+          "mean_search_units": 20.28776042,
+          "mean_value": 5.37655619,
+          "mean_net": 5.17367859,
+          "exhausted": 3
+        },
+        "size": {
+          "mean_states": 7.765625,
+          "mean_search_units": 33.3359375,
+          "mean_value": 5.97748157,
+          "mean_net": 5.6341222,
+          "exhausted": 3
+        },
+        "adaptive": {
+          "mean_states": 7.69661458,
+          "mean_search_units": 31.87239583,
+          "mean_value": 5.97748157,
+          "mean_net": 5.62875761,
+          "exhausted": 3
+        }
+      },
+      "same_size_adaptive_plan": 768,
+      "same_size_adaptive_value": 768,
+      "size_one_step_calls": 454,
+      "adaptive_one_step_calls": 372,
+      "verdict": {
+        "criteria": {
+          "primary_lower_above_0.02": false,
+          "no_shift_mean_loss": false,
+          "family_margin_0.20": true
+        },
+        "passed": false,
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.90602928,
+            "band": [
+              0.81922816,
+              0.9928304
+            ],
+            "shifted_mean": 0.6255935
+          },
+          "myopic": {
+            "mean": 0.45507902,
+            "band": [
+              0.38917339,
+              0.52098466
+            ],
+            "shifted_mean": 0.21253951
+          },
+          "pruned": {
+            "mean": 0.49676867,
+            "band": [
+              0.44748494,
+              0.54605239
+            ],
+            "shifted_mean": 0.89994757
+          },
+          "size": {
+            "mean": -0.00536458,
+            "band": [
+              -0.00810617,
+              -0.00262299
+            ],
+            "shifted_mean": -0.01268229
+          }
+        },
+        "worst_family_margin": -0.11
+      }
+    },
+    "rank_first": {
+      "unbounded": {
+        "mean_states": 1.9453125,
+        "mean_search_units": 15.79817708,
+        "mean_value": 5.38068637,
+        "mean_net": 5.2227046,
+        "exhausted": 0
+      },
+      "capped": {
+        "myopic": {
+          "mean_states": 1.9453125,
+          "mean_search_units": 15.79817708,
+          "mean_value": 5.38068637,
+          "mean_net": 5.2227046,
+          "exhausted": 0
+        },
+        "size": {
+          "mean_states": 6.91276042,
+          "mean_search_units": 28.89322917,
+          "mean_value": 5.98161175,
+          "mean_net": 5.68267946,
+          "exhausted": 0
+        },
+        "adaptive": {
+          "mean_states": 6.84375,
+          "mean_search_units": 27.4296875,
+          "mean_value": 5.98161175,
+          "mean_net": 5.67731487,
+          "exhausted": 0
+        }
+      },
+      "same_size_adaptive_plan": 768,
+      "same_size_adaptive_value": 768,
+      "size_one_step_calls": 454,
+      "adaptive_one_step_calls": 372,
+      "verdict": {
+        "criteria": {
+          "primary_lower_above_0.02": false,
+          "no_shift_mean_loss": false,
+          "family_margin_0.20": true
+        },
+        "passed": false,
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.95458654,
+            "band": [
+              0.86712767,
+              1.04204541
+            ],
+            "shifted_mean": 0.7226299
+          },
+          "myopic": {
+            "mean": 0.45461027,
+            "band": [
+              0.38867533,
+              0.52054521
+            ],
+            "shifted_mean": 0.21230514
+          },
+          "pruned": {
+            "mean": 0.54532593,
+            "band": [
+              0.49803252,
+              0.59261934
+            ],
+            "shifted_mean": 0.99698397
+          },
+          "size": {
+            "mean": -0.00536458,
+            "band": [
+              -0.00810617,
+              -0.00262299
+            ],
+            "shifted_mean": -0.01268229
+          }
+        },
+        "worst_family_margin": -0.11
+      }
+    },
+    "effect_rank_first_minus_myopic": {
+      "unbounded": {
+        "changed_plan": 0,
+        "changed_value": 0,
+        "changed_work": 74,
+        "wins": 74,
+        "losses": 0,
+        "ties": 694,
+        "mean_gain": 0.04598958,
+        "min_gain": 0.0,
+        "max_gain": 1.68
+      },
+      "capped": {
+        "myopic": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 74,
+          "wins": 74,
+          "losses": 0,
+          "ties": 694,
+          "mean_gain": 0.04902601,
+          "min_gain": 0.0,
+          "max_gain": 2.34555556
+        },
+        "size": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 71,
+          "wins": 71,
+          "losses": 0,
+          "ties": 697,
+          "mean_gain": 0.04855726,
+          "min_gain": 0.0,
+          "max_gain": 2.34555556
+        },
+        "adaptive": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 71,
+          "wins": 71,
+          "losses": 0,
+          "ties": 697,
+          "mean_gain": 0.04855726,
+          "min_gain": 0.0,
+          "max_gain": 2.34555556
+        }
+      }
+    },
+    "noisy_63098": {
+      "unbounded": {
+        "myopic": {
+          "states": 34,
+          "search_units": 174,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "68457/20000"
+        },
+        "rank_first": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        }
+      },
+      "cap": {
+        "myopic": {
+          "states": 32,
+          "search_units": 156,
+          "exhausted": true,
+          "first": "accept",
+          "value": "4",
+          "net": "61/25"
+        },
+        "rank_first": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        }
+      }
+    }
+  },
+  "reversed": {
+    "myopic": {
+      "unbounded": {
+        "mean_states": 2.75520833,
+        "mean_search_units": 20.33203125,
+        "mean_value": 5.38068637,
+        "mean_net": 5.17736606,
+        "exhausted": 0
+      },
+      "capped": {
+        "myopic": {
+          "mean_states": 2.73177083,
+          "mean_search_units": 20.15494792,
+          "mean_value": 5.37401033,
+          "mean_net": 5.17246085,
+          "exhausted": 3
+        },
+        "size": {
+          "mean_states": 7.68489583,
+          "mean_search_units": 33.20572917,
+          "mean_value": 5.97493571,
+          "mean_net": 5.63287842,
+          "exhausted": 3
+        },
+        "adaptive": {
+          "mean_states": 7.63932292,
+          "mean_search_units": 31.8125,
+          "mean_value": 5.97493571,
+          "mean_net": 5.62681071,
+          "exhausted": 3
+        }
+      },
+      "same_size_adaptive_plan": 768,
+      "same_size_adaptive_value": 768,
+      "size_one_step_calls": 454,
+      "adaptive_one_step_calls": 372,
+      "verdict": {
+        "criteria": {
+          "primary_lower_above_0.02": false,
+          "no_shift_mean_loss": false,
+          "family_margin_0.20": true
+        },
+        "passed": false,
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.90408237,
+            "band": [
+              0.81833031,
+              0.98983444
+            ],
+            "shifted_mean": 0.62408251
+          },
+          "myopic": {
+            "mean": 0.45434986,
+            "band": [
+              0.38908311,
+              0.5196166
+            ],
+            "shifted_mean": 0.21217493
+          },
+          "pruned": {
+            "mean": 0.46817156,
+            "band": [
+              0.42838144,
+              0.50796168
+            ],
+            "shifted_mean": 0.88436929
+          },
+          "size": {
+            "mean": -0.00606771,
+            "band": [
+              -0.00864828,
+              -0.00348713
+            ],
+            "shifted_mean": -0.01303385
+          }
+        },
+        "worst_family_margin": -0.11
+      }
+    },
+    "rank_first": {
+      "unbounded": {
+        "mean_states": 1.9453125,
+        "mean_search_units": 15.79817708,
+        "mean_value": 5.38068637,
+        "mean_net": 5.2227046,
+        "exhausted": 0
+      },
+      "capped": {
+        "myopic": {
+          "mean_states": 1.9453125,
+          "mean_search_units": 15.79817708,
+          "mean_value": 5.38068637,
+          "mean_net": 5.2227046,
+          "exhausted": 0
+        },
+        "size": {
+          "mean_states": 6.9140625,
+          "mean_search_units": 28.90104167,
+          "mean_value": 5.98161175,
+          "mean_net": 5.68260133,
+          "exhausted": 0
+        },
+        "adaptive": {
+          "mean_states": 6.86848958,
+          "mean_search_units": 27.5078125,
+          "mean_value": 5.98161175,
+          "mean_net": 5.67653362,
+          "exhausted": 0
+        }
+      },
+      "same_size_adaptive_plan": 768,
+      "same_size_adaptive_value": 768,
+      "size_one_step_calls": 454,
+      "adaptive_one_step_calls": 372,
+      "verdict": {
+        "criteria": {
+          "primary_lower_above_0.02": false,
+          "no_shift_mean_loss": false,
+          "family_margin_0.20": true
+        },
+        "passed": false,
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.95380529,
+            "band": [
+              0.86726291,
+              1.04034767
+            ],
+            "shifted_mean": 0.72223928
+          },
+          "myopic": {
+            "mean": 0.45382902,
+            "band": [
+              0.38858549,
+              0.51907256
+            ],
+            "shifted_mean": 0.21191451
+          },
+          "pruned": {
+            "mean": 0.51789448,
+            "band": [
+              0.47689979,
+              0.55888916
+            ],
+            "shifted_mean": 0.98252606
+          },
+          "size": {
+            "mean": -0.00606771,
+            "band": [
+              -0.00864828,
+              -0.00348713
+            ],
+            "shifted_mean": -0.01303385
+          }
+        },
+        "worst_family_margin": -0.11
+      }
+    },
+    "effect_rank_first_minus_myopic": {
+      "unbounded": {
+        "changed_plan": 0,
+        "changed_value": 0,
+        "changed_work": 67,
+        "wins": 67,
+        "losses": 0,
+        "ties": 701,
+        "mean_gain": 0.04533854,
+        "min_gain": 0.0,
+        "max_gain": 2.32
+      },
+      "capped": {
+        "myopic": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 67,
+          "wins": 67,
+          "losses": 0,
+          "ties": 701,
+          "mean_gain": 0.05024375,
+          "min_gain": 0.0,
+          "max_gain": 4.37
+        },
+        "size": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 64,
+          "wins": 64,
+          "losses": 0,
+          "ties": 704,
+          "mean_gain": 0.04972292,
+          "min_gain": 0.0,
+          "max_gain": 4.37
+        },
+        "adaptive": {
+          "changed_plan": 3,
+          "changed_value": 3,
+          "changed_work": 64,
+          "wins": 64,
+          "losses": 0,
+          "ties": 704,
+          "mean_gain": 0.04972292,
+          "min_gain": 0.0,
+          "max_gain": 4.37
+        }
+      }
+    },
+    "noisy_63098": {
+      "unbounded": {
+        "myopic": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        },
+        "rank_first": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        }
+      },
+      "cap": {
+        "myopic": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        },
+        "rank_first": {
+          "states": 9,
+          "search_units": 50,
+          "exhausted": false,
+          "first": "q3",
+          "value": "103257/20000",
+          "net": "93257/20000"
+        }
+      }
+    }
+  },
+  "reversed_minus_original": {
+    "myopic": {
+      "unbounded": {
+        "changed_plan": 16,
+        "changed_value": 0,
+        "changed_work": 102,
+        "wins": 51,
+        "losses": 51,
+        "ties": 666,
+        "mean_gain": 0.00065104,
+        "min_gain": -2.32,
+        "max_gain": 1.68
+      },
+      "myopic": {
+        "changed_plan": 22,
+        "changed_value": 6,
+        "changed_work": 102,
+        "wins": 51,
+        "losses": 51,
+        "ties": 666,
+        "mean_gain": -0.00121774,
+        "min_gain": -4.37,
+        "max_gain": 2.34555556
+      },
+      "size": {
+        "changed_plan": 145,
+        "changed_value": 6,
+        "changed_work": 135,
+        "wins": 68,
+        "losses": 67,
+        "ties": 633,
+        "mean_gain": -0.00124378,
+        "min_gain": -4.37,
+        "max_gain": 2.34555556
+      },
+      "adaptive": {
+        "changed_plan": 145,
+        "changed_value": 6,
+        "changed_work": 133,
+        "wins": 66,
+        "losses": 67,
+        "ties": 635,
+        "mean_gain": -0.0019469,
+        "min_gain": -4.37,
+        "max_gain": 2.34555556
+      }
+    },
+    "rank_first": {
+      "unbounded": {
+        "changed_plan": 16,
+        "changed_value": 0,
+        "changed_work": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 768,
+        "mean_gain": 0.0,
+        "min_gain": 0.0,
+        "max_gain": 0.0
+      },
+      "myopic": {
+        "changed_plan": 16,
+        "changed_value": 0,
+        "changed_work": 0,
+        "wins": 0,
+        "losses": 0,
+        "ties": 768,
+        "mean_gain": 0.0,
+        "min_gain": 0.0,
+        "max_gain": 0.0
+      },
+      "size": {
+        "changed_plan": 139,
+        "changed_value": 0,
+        "changed_work": 39,
+        "wins": 20,
+        "losses": 19,
+        "ties": 729,
+        "mean_gain": -7.813e-05,
+        "min_gain": -0.3,
+        "max_gain": 0.27
+      },
+      "adaptive": {
+        "changed_plan": 139,
+        "changed_value": 0,
+        "changed_work": 37,
+        "wins": 18,
+        "losses": 19,
+        "ties": 731,
+        "mean_gain": -0.00078125,
+        "min_gain": -0.3,
+        "max_gain": 0.27
+      }
+    }
+  }
+}

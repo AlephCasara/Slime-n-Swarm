@@ -1,6 +1,7 @@
 """Contrato de observação e controles analíticos para Thompson sampling."""
 
 import random
+from itertools import permutations
 import unittest
 from unittest.mock import patch
 
@@ -94,3 +95,21 @@ class ThompsonTests(unittest.TestCase):
                          [None, 2, 0, 0, 1, 2, 1, 2, 2, 2, 1, 2, 1, None, 1, 2])
         self.assertEqual(learner.alpha, [159, 133, 35])
         self.assertEqual(learner.beta, [222, 197, 68])
+
+    def test_all_relabellings_with_delay_censoring_and_veto(self):
+        for rename in permutations(range(4)):
+            original, relabelled = Thompson(4, 539), Thompson(4, 539)
+            rng = random.Random(381)
+            calendar = [[] for _ in range(320)]
+            for t, batch in enumerate(calendar):
+                order = tuple(rng.sample(range(4), 4))
+                mask = tuple(bool(t % 17) and rng.random() > 0.25 for _ in order)
+                pick = original.choose(batch, order, mask)
+                other = relabelled.choose(batch[::-1], tuple(rename[i] for i in order),
+                                          tuple(mask[rename.index(i)] for i in range(4)))
+                self.assertEqual(other, None if pick is None else rename[pick], (rename, t))
+                self.assertEqual(original.alpha, [relabelled.alpha[i] for i in rename])
+                self.assertEqual(original.beta, [relabelled.beta[i] for i in rename])
+                due = t + rng.choice((1, 2, 17, 45))
+                if pick is not None and t % 7 and due < len(calendar):
+                    calendar[due].append((t, int(pick == (t // 40) % 4)))

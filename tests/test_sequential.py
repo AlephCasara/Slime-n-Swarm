@@ -116,6 +116,9 @@ class ExperimentTests(unittest.TestCase):
         self.assertEqual(contrast([3, 3], [4, 5])["losses"], 2)
         with self.assertRaises(ValueError):
             benchmark([1], [1, 2])
+        for alias in (-7, False, 3.5):
+            with self.assertRaises(ValueError):
+                benchmark([7], [alias, 8])
 
     def test_short_replay(self):
         small = benchmark([100], [101, 102])

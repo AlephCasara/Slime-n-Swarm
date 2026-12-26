@@ -1,0 +1,1448 @@
+{
+  "analysis": "post_hoc",
+  "worlds": [
+    0,
+    1
+  ],
+  "flips": [
+    "0",
+    "1/4",
+    "1/2",
+    "1"
+  ],
+  "original": {
+    "horizons": [
+      2,
+      8,
+      32
+    ],
+    "budgets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "fees": [
+      "0",
+      "1/10",
+      "1/2",
+      "2",
+      "5"
+    ],
+    "trials": 60,
+    "cells": 240,
+    "trials_with_identical_decisions": 60,
+    "by_flip": {
+      "0": {
+        "rule_wins": 0,
+        "ties": 60,
+        "rule_losses": 0,
+        "same_audits": 60,
+        "same_regret_and_audits": 60
+      },
+      "1/4": {
+        "rule_wins": 0,
+        "ties": 60,
+        "rule_losses": 0,
+        "same_audits": 60,
+        "same_regret_and_audits": 60
+      },
+      "1/2": {
+        "rule_wins": 0,
+        "ties": 60,
+        "rule_losses": 0,
+        "same_audits": 60,
+        "same_regret_and_audits": 60
+      },
+      "1": {
+        "rule_wins": 0,
+        "ties": 60,
+        "rule_losses": 0,
+        "same_audits": 60,
+        "same_regret_and_audits": 60
+      }
+    },
+    "divergent_trials": []
+  },
+  "extra_k_le_4": {
+    "horizons": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      9,
+      15
+    ],
+    "budgets": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "fees": [
+      "0",
+      "1/1000",
+      "1/100",
+      "9/725",
+      "1/50",
+      "9/100",
+      "11/40"
+    ],
+    "trials": 245,
+    "cells": 980,
+    "trials_with_identical_decisions": 245,
+    "by_flip": {
+      "0": {
+        "rule_wins": 0,
+        "ties": 245,
+        "rule_losses": 0,
+        "same_audits": 245,
+        "same_regret_and_audits": 245
+      },
+      "1/4": {
+        "rule_wins": 0,
+        "ties": 245,
+        "rule_losses": 0,
+        "same_audits": 245,
+        "same_regret_and_audits": 245
+      },
+      "1/2": {
+        "rule_wins": 0,
+        "ties": 245,
+        "rule_losses": 0,
+        "same_audits": 245,
+        "same_regret_and_audits": 245
+      },
+      "1": {
+        "rule_wins": 0,
+        "ties": 245,
+        "rule_losses": 0,
+        "same_audits": 245,
+        "same_regret_and_audits": 245
+      }
+    },
+    "divergent_trials": []
+  },
+  "extra_k_gt_4": {
+    "horizons": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      9,
+      15
+    ],
+    "budgets": [
+      5,
+      6,
+      8
+    ],
+    "fees": [
+      "0",
+      "1/1000",
+      "1/100",
+      "9/725",
+      "1/50",
+      "9/100",
+      "11/40"
+    ],
+    "trials": 147,
+    "cells": 588,
+    "trials_with_identical_decisions": 117,
+    "by_flip": {
+      "0": {
+        "rule_wins": 0,
+        "ties": 117,
+        "rule_losses": 30,
+        "same_audits": 117,
+        "same_regret_and_audits": 117
+      },
+      "1/4": {
+        "rule_wins": 0,
+        "ties": 117,
+        "rule_losses": 30,
+        "same_audits": 117,
+        "same_regret_and_audits": 117
+      },
+      "1/2": {
+        "rule_wins": 21,
+        "ties": 126,
+        "rule_losses": 0,
+        "same_audits": 117,
+        "same_regret_and_audits": 117
+      },
+      "1": {
+        "rule_wins": 30,
+        "ties": 117,
+        "rule_losses": 0,
+        "same_audits": 117,
+        "same_regret_and_audits": 117
+      }
+    },
+    "divergent_trials": [
+      {
+        "horizon": 6,
+        "budget": 5,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 4,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "1019799/2000000",
+            "dp_regret": "1019511/2000000",
+            "rule_minus_dp": "9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "178971471/256000000",
+            "dp_regret": "357868413/512000000",
+            "rule_minus_dp": "74529/512000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "9/10",
+            "dp_regret": "9/10",
+            "rule_minus_dp": "0",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "2580201/2000000",
+            "dp_regret": "2580489/2000000",
+            "rule_minus_dp": "-9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 6,
+        "budget": 5,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 4,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "10234779/20000000",
+            "dp_regret": "10233831/20000000",
+            "rule_minus_dp": "237/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "224328309/320000000",
+            "dp_regret": "448618227/640000000",
+            "rule_minus_dp": "38391/640000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "115449/128000",
+            "dp_regret": "230919/256000",
+            "rule_minus_dp": "-21/256000",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "25838799/20000000",
+            "dp_regret": "25843611/20000000",
+            "rule_minus_dp": "-1203/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 6,
+        "budget": 6,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 4,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "1019799/2000000",
+            "dp_regret": "1019511/2000000",
+            "rule_minus_dp": "9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "178971471/256000000",
+            "dp_regret": "357868413/512000000",
+            "rule_minus_dp": "74529/512000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "9/10",
+            "dp_regret": "9/10",
+            "rule_minus_dp": "0",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "2580201/2000000",
+            "dp_regret": "2580489/2000000",
+            "rule_minus_dp": "-9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 6,
+        "budget": 6,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 4,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "10234779/20000000",
+            "dp_regret": "10233831/20000000",
+            "rule_minus_dp": "237/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "224328309/320000000",
+            "dp_regret": "448618227/640000000",
+            "rule_minus_dp": "38391/640000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "115449/128000",
+            "dp_regret": "230919/256000",
+            "rule_minus_dp": "-21/256000",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "25838799/20000000",
+            "dp_regret": "25843611/20000000",
+            "rule_minus_dp": "-1203/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 6,
+        "budget": 8,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 4,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "1019799/2000000",
+            "dp_regret": "1019511/2000000",
+            "rule_minus_dp": "9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "178971471/256000000",
+            "dp_regret": "357868413/512000000",
+            "rule_minus_dp": "74529/512000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "9/10",
+            "dp_regret": "9/10",
+            "rule_minus_dp": "0",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "2580201/2000000",
+            "dp_regret": "2580489/2000000",
+            "rule_minus_dp": "-9/62500",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 6,
+        "budget": 8,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 4,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "10234779/20000000",
+            "dp_regret": "10233831/20000000",
+            "rule_minus_dp": "237/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          },
+          "1/4": {
+            "rule_regret": "224328309/320000000",
+            "dp_regret": "448618227/640000000",
+            "rule_minus_dp": "38391/640000000",
+            "rule_audits": "2455881/1280000",
+            "dp_audits": "5130843/2560000"
+          },
+          "1/2": {
+            "rule_regret": "115449/128000",
+            "dp_regret": "230919/256000",
+            "rule_minus_dp": "-21/256000",
+            "rule_audits": "249/128",
+            "dp_audits": "519/256"
+          },
+          "1": {
+            "rule_regret": "25838799/20000000",
+            "dp_regret": "25843611/20000000",
+            "rule_minus_dp": "-1203/5000000",
+            "rule_audits": "36789/20000",
+            "dp_audits": "38721/20000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 5,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 7,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "9921663/16000000",
+            "dp_regret": "9867807/16000000",
+            "rule_minus_dp": "1683/500000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          },
+          "1/4": {
+            "rule_regret": "1970248077/2048000000",
+            "dp_regret": "3926559231/4096000000",
+            "rule_minus_dp": "13936923/4096000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "64195599/20480000"
+          },
+          "1/2": {
+            "rule_regret": "27/20",
+            "dp_regret": "27/20",
+            "rule_minus_dp": "0",
+            "rule_audits": "2767/1024",
+            "dp_audits": "6555/2048"
+          },
+          "1": {
+            "rule_regret": "33278337/16000000",
+            "dp_regret": "33332193/16000000",
+            "rule_minus_dp": "-1683/500000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 5,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 7,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "99601357/160000000",
+            "dp_regret": "99149973/160000000",
+            "rule_minus_dp": "56423/20000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          },
+          "1/4": {
+            "rule_regret": "4939062959/5120000000",
+            "dp_regret": "9848495877/10240000000",
+            "rule_minus_dp": "29630041/10240000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "64195599/20480000"
+          },
+          "1/2": {
+            "rule_regret": "1385167/1024000",
+            "dp_regret": "554271/409600",
+            "rule_minus_dp": "-1021/2048000",
+            "rule_audits": "2767/1024",
+            "dp_audits": "6555/2048"
+          },
+          "1": {
+            "rule_regret": "333168097/160000000",
+            "dp_regret": "333793833/160000000",
+            "rule_minus_dp": "-78217/20000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 5,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 7,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "1030639/1600000",
+            "dp_regret": "5151543/8000000",
+            "rule_minus_dp": "413/2000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "402159/160000"
+          },
+          "1/4": {
+            "rule_regret": "2024019143/2048000000",
+            "dp_regret": "404698521/409600000",
+            "rule_minus_dp": "263269/1024000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "13981893/5120000"
+          },
+          "1/2": {
+            "rule_regret": "141007/102400",
+            "dp_regret": "70557/51200",
+            "rule_minus_dp": "-107/102400",
+            "rule_audits": "2767/1024",
+            "dp_audits": "1437/512"
+          },
+          "1": {
+            "rule_regret": "4207883/2000000",
+            "dp_regret": "2106327/1000000",
+            "rule_minus_dp": "-4771/2000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "402159/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 6,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 7,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "9921663/16000000",
+            "dp_regret": "9867807/16000000",
+            "rule_minus_dp": "1683/500000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          },
+          "1/4": {
+            "rule_regret": "1970248077/2048000000",
+            "dp_regret": "3926559231/4096000000",
+            "rule_minus_dp": "13936923/4096000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "64195599/20480000"
+          },
+          "1/2": {
+            "rule_regret": "27/20",
+            "dp_regret": "27/20",
+            "rule_minus_dp": "0",
+            "rule_audits": "2767/1024",
+            "dp_audits": "6555/2048"
+          },
+          "1": {
+            "rule_regret": "33278337/16000000",
+            "dp_regret": "33332193/16000000",
+            "rule_minus_dp": "-1683/500000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 6,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 7,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "99601357/160000000",
+            "dp_regret": "99149973/160000000",
+            "rule_minus_dp": "56423/20000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          },
+          "1/4": {
+            "rule_regret": "4939062959/5120000000",
+            "dp_regret": "9848495877/10240000000",
+            "rule_minus_dp": "29630041/10240000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "64195599/20480000"
+          },
+          "1/2": {
+            "rule_regret": "1385167/1024000",
+            "dp_regret": "554271/409600",
+            "rule_minus_dp": "-1021/2048000",
+            "rule_audits": "2767/1024",
+            "dp_audits": "6555/2048"
+          },
+          "1": {
+            "rule_regret": "333168097/160000000",
+            "dp_regret": "333793833/160000000",
+            "rule_minus_dp": "-78217/20000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "471903/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 6,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 7,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "1030639/1600000",
+            "dp_regret": "5151543/8000000",
+            "rule_minus_dp": "413/2000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "402159/160000"
+          },
+          "1/4": {
+            "rule_regret": "2024019143/2048000000",
+            "dp_regret": "404698521/409600000",
+            "rule_minus_dp": "263269/1024000000",
+            "rule_audits": "26885533/10240000",
+            "dp_audits": "13981893/5120000"
+          },
+          "1/2": {
+            "rule_regret": "141007/102400",
+            "dp_regret": "70557/51200",
+            "rule_minus_dp": "-107/102400",
+            "rule_audits": "2767/1024",
+            "dp_audits": "1437/512"
+          },
+          "1": {
+            "rule_regret": "4207883/2000000",
+            "dp_regret": "2106327/1000000",
+            "rule_minus_dp": "-4771/2000000",
+            "rule_audits": "384727/160000",
+            "dp_audits": "402159/160000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 8,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 7,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "247990887/400000000",
+            "dp_regret": "49313691/80000000",
+            "rule_minus_dp": "44451/12500000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "2490699/800000"
+          },
+          "1/4": {
+            "rule_regret": "393975011871/409600000000",
+            "dp_regret": "156987765711/163840000000",
+            "rule_minus_dp": "3011195187/819200000000",
+            "rule_audits": "5410387939/2048000000",
+            "dp_audits": "2694310419/819200000"
+          },
+          "1/2": {
+            "rule_regret": "27/20",
+            "dp_regret": "27/20",
+            "rule_minus_dp": "0",
+            "rule_audits": "5575/2048",
+            "dp_audits": "13731/4096"
+          },
+          "1": {
+            "rule_regret": "832009113/400000000",
+            "dp_regret": "166686309/80000000",
+            "rule_minus_dp": "-44451/12500000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "2490699/800000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 8,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 7,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "2489557253/4000000000",
+            "dp_regret": "2477819613/4000000000",
+            "rule_minus_dp": "293441/100000000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "12008343/4000000"
+          },
+          "1/4": {
+            "rule_regret": "987642723647/1024000000000",
+            "dp_regret": "3938036176623/4096000000000",
+            "rule_minus_dp": "2506943593/819200000000",
+            "rule_audits": "5410387939/2048000000",
+            "dp_audits": "26311050051/8192000000"
+          },
+          "1/2": {
+            "rule_regret": "22163/16384",
+            "dp_regret": "88689/65536",
+            "rule_minus_dp": "-37/65536",
+            "rule_audits": "5575/2048",
+            "dp_audits": "26925/8192"
+          },
+          "1": {
+            "rule_regret": "8329739513/4000000000",
+            "dp_regret": "8346197073/4000000000",
+            "rule_minus_dp": "-411439/100000000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "12008343/4000000"
+          }
+        }
+      },
+      {
+        "horizon": 9,
+        "budget": 8,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 7,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "25763927/40000000",
+            "dp_regret": "128773887/200000000",
+            "rule_minus_dp": "11437/50000000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "10093719/4000000"
+          },
+          "1/4": {
+            "rule_regret": "404795787749/409600000000",
+            "dp_regret": "404684435019/409600000000",
+            "rule_minus_dp": "11135273/40960000000",
+            "rule_audits": "5410387939/2048000000",
+            "dp_audits": "1409145063/512000000"
+          },
+          "1/2": {
+            "rule_regret": "56411/40960",
+            "dp_regret": "141141/102400",
+            "rule_minus_dp": "-227/204800",
+            "rule_audits": "5575/2048",
+            "dp_audits": "2901/1024"
+          },
+          "1": {
+            "rule_regret": "105207187/50000000",
+            "dp_regret": "52664979/25000000",
+            "rule_minus_dp": "-122771/50000000",
+            "rule_audits": "9648383/4000000",
+            "dp_audits": "10093719/4000000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 5,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 13,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "31661199/40960000",
+            "dp_regret": "6137379/8192000",
+            "rule_minus_dp": "30447/1280000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          },
+          "1/4": {
+            "rule_regret": "1502042661/1048576000",
+            "dp_regret": "14768295003/10485760000",
+            "rule_minus_dp": "252131607/10485760000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "5135976459/1310720000"
+          },
+          "1/2": {
+            "rule_regret": "9/4",
+            "dp_regret": "9/4",
+            "rule_minus_dp": "0",
+            "rule_audits": "209681/65536",
+            "dp_audits": "529803/131072"
+          },
+          "1": {
+            "rule_regret": "152658801/40960000",
+            "dp_regret": "30726621/8192000",
+            "rule_minus_dp": "-30447/1280000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 5,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 13,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "7943097257/10240000000",
+            "dp_regret": "7708390173/10240000000",
+            "rule_minus_dp": "58676771/2560000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          },
+          "1/4": {
+            "rule_regret": "470395203439/327680000000",
+            "dp_regret": "925586425917/655360000000",
+            "rule_minus_dp": "15203980961/655360000000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "5135976459/1310720000"
+          },
+          "1/2": {
+            "rule_regret": "147665681/65536000",
+            "dp_regret": "295441803/131072000",
+            "rule_minus_dp": "-110441/131072000",
+            "rule_audits": "209681/65536",
+            "dp_audits": "529803/131072"
+          },
+          "1": {
+            "rule_regret": "38192497757/10240000000",
+            "dp_regret": "38444942673/10240000000",
+            "rule_minus_dp": "-63111229/2560000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 5,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 13,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "409663741/512000000",
+            "dp_regret": "80357097/102400000",
+            "rule_minus_dp": "492391/32000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36066531/10240000"
+          },
+          "1/4": {
+            "rule_regret": "191782820131/131072000000",
+            "dp_regret": "94855457127/65536000000",
+            "rule_minus_dp": "2071905877/131072000000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "1266065187/327680000"
+          },
+          "1/2": {
+            "rule_regret": "14955281/6553600",
+            "dp_regret": "1500699/655360",
+            "rule_minus_dp": "-51709/6553600",
+            "rule_audits": "209681/65536",
+            "dp_audits": "130695/32768"
+          },
+          "1": {
+            "rule_regret": "961066883/256000000",
+            "dp_regret": "969140523/256000000",
+            "rule_minus_dp": "-201841/6400000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36066531/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 5,
+        "fee": "9/725",
+        "first_difference": {
+          "rounds": 13,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "23955079527/29696000000",
+            "dp_regret": "23555290023/29696000000",
+            "rule_minus_dp": "6246711/464000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "35445963/10240000"
+          },
+          "1/4": {
+            "rule_regret": "5589634101921/3801088000000",
+            "dp_regret": "2768390779257/1900544000000",
+            "rule_minus_dp": "52852543407/3801088000000",
+            "rule_audits": "2002735533/655360000",
+            "dp_audits": "1244840001/327680000"
+          },
+          "1/2": {
+            "rule_regret": "108781749/47513600",
+            "dp_regret": "54609453/23756800",
+            "rule_minus_dp": "-437157/47513600",
+            "rule_audits": "208461/65536",
+            "dp_audits": "128517/32768"
+          },
+          "1": {
+            "rule_regret": "111669738417/29696000000",
+            "dp_regret": "112628819313/29696000000",
+            "rule_minus_dp": "-14985639/464000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "35445963/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 5,
+        "fee": "1/50",
+        "first_difference": {
+          "rounds": 13,
+          "left": 3,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "847034349/1024000000",
+            "dp_regret": "838881357/1024000000",
+            "rule_minus_dp": "254781/32000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "34711131/10240000"
+          },
+          "1/4": {
+            "rule_regret": "195784636737/131072000000",
+            "dp_regret": "97337460363/65536000000",
+            "rule_minus_dp": "1109716011/131072000000",
+            "rule_audits": "2002735533/655360000",
+            "dp_audits": "1222022787/327680000"
+          },
+          "1/2": {
+            "rule_regret": "7581261/3276800",
+            "dp_regret": "3812649/1638400",
+            "rule_minus_dp": "-44037/3276800",
+            "rule_audits": "208461/65536",
+            "dp_audits": "126249/32768"
+          },
+          "1": {
+            "rule_regret": "3871677759/1024000000",
+            "dp_regret": "3907963167/1024000000",
+            "rule_minus_dp": "-1133919/32000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "34711131/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 6,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 13,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "31661199/40960000",
+            "dp_regret": "6137379/8192000",
+            "rule_minus_dp": "30447/1280000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          },
+          "1/4": {
+            "rule_regret": "1502042661/1048576000",
+            "dp_regret": "14768295003/10485760000",
+            "rule_minus_dp": "252131607/10485760000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "5135976459/1310720000"
+          },
+          "1/2": {
+            "rule_regret": "9/4",
+            "dp_regret": "9/4",
+            "rule_minus_dp": "0",
+            "rule_audits": "209681/65536",
+            "dp_audits": "529803/131072"
+          },
+          "1": {
+            "rule_regret": "152658801/40960000",
+            "dp_regret": "30726621/8192000",
+            "rule_minus_dp": "-30447/1280000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 6,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 13,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "7943097257/10240000000",
+            "dp_regret": "7708390173/10240000000",
+            "rule_minus_dp": "58676771/2560000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          },
+          "1/4": {
+            "rule_regret": "470395203439/327680000000",
+            "dp_regret": "925586425917/655360000000",
+            "rule_minus_dp": "15203980961/655360000000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "5135976459/1310720000"
+          },
+          "1/2": {
+            "rule_regret": "147665681/65536000",
+            "dp_regret": "295441803/131072000",
+            "rule_minus_dp": "-110441/131072000",
+            "rule_audits": "209681/65536",
+            "dp_audits": "529803/131072"
+          },
+          "1": {
+            "rule_regret": "38192497757/10240000000",
+            "dp_regret": "38444942673/10240000000",
+            "rule_minus_dp": "-63111229/2560000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36666423/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 6,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 13,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "409663741/512000000",
+            "dp_regret": "80357097/102400000",
+            "rule_minus_dp": "492391/32000000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36066531/10240000"
+          },
+          "1/4": {
+            "rule_regret": "191782820131/131072000000",
+            "dp_regret": "94855457127/65536000000",
+            "rule_minus_dp": "2071905877/131072000000",
+            "rule_audits": "2013743753/655360000",
+            "dp_audits": "1266065187/327680000"
+          },
+          "1/2": {
+            "rule_regret": "14955281/6553600",
+            "dp_regret": "1500699/655360",
+            "rule_minus_dp": "-51709/6553600",
+            "rule_audits": "209681/65536",
+            "dp_audits": "130695/32768"
+          },
+          "1": {
+            "rule_regret": "961066883/256000000",
+            "dp_regret": "969140523/256000000",
+            "rule_minus_dp": "-201841/6400000",
+            "rule_audits": "27797507/10240000",
+            "dp_audits": "36066531/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 6,
+        "fee": "9/725",
+        "first_difference": {
+          "rounds": 13,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "23955079527/29696000000",
+            "dp_regret": "23555290023/29696000000",
+            "rule_minus_dp": "6246711/464000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "35445963/10240000"
+          },
+          "1/4": {
+            "rule_regret": "5589634101921/3801088000000",
+            "dp_regret": "2768390779257/1900544000000",
+            "rule_minus_dp": "52852543407/3801088000000",
+            "rule_audits": "2002735533/655360000",
+            "dp_audits": "1244840001/327680000"
+          },
+          "1/2": {
+            "rule_regret": "108781749/47513600",
+            "dp_regret": "54609453/23756800",
+            "rule_minus_dp": "-437157/47513600",
+            "rule_audits": "208461/65536",
+            "dp_audits": "128517/32768"
+          },
+          "1": {
+            "rule_regret": "111669738417/29696000000",
+            "dp_regret": "112628819313/29696000000",
+            "rule_minus_dp": "-14985639/464000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "35445963/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 6,
+        "fee": "1/50",
+        "first_difference": {
+          "rounds": 13,
+          "left": 4,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "847034349/1024000000",
+            "dp_regret": "838881357/1024000000",
+            "rule_minus_dp": "254781/32000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "34711131/10240000"
+          },
+          "1/4": {
+            "rule_regret": "195784636737/131072000000",
+            "dp_regret": "97337460363/65536000000",
+            "rule_minus_dp": "1109716011/131072000000",
+            "rule_audits": "2002735533/655360000",
+            "dp_audits": "1222022787/327680000"
+          },
+          "1/2": {
+            "rule_regret": "7581261/3276800",
+            "dp_regret": "3812649/1638400",
+            "rule_minus_dp": "-44037/3276800",
+            "rule_audits": "208461/65536",
+            "dp_audits": "126249/32768"
+          },
+          "1": {
+            "rule_regret": "3871677759/1024000000",
+            "dp_regret": "3907963167/1024000000",
+            "rule_minus_dp": "-1133919/32000000",
+            "rule_audits": "27678027/10240000",
+            "dp_audits": "34711131/10240000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 8,
+        "fee": "0",
+        "first_difference": {
+          "rounds": 13,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "19631890719/25600000000",
+            "dp_regret": "3757682547/5120000000",
+            "rule_minus_dp": "26358687/800000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "236738643/51200000"
+          },
+          "1/4": {
+            "rule_regret": "9330233746113/6553600000000",
+            "dp_regret": "3634540865613/2621440000000",
+            "rule_minus_dp": "487763164161/13107200000000",
+            "rule_audits": "107366700217/32768000000",
+            "dp_audits": "66969795237/13107200000"
+          },
+          "1/2": {
+            "rule_regret": "9/4",
+            "dp_regret": "9/4",
+            "rule_minus_dp": "0",
+            "rule_audits": "226259/65536",
+            "dp_audits": "694581/131072"
+          },
+          "1": {
+            "rule_regret": "95568109281/25600000000",
+            "dp_regret": "19282317453/5120000000",
+            "rule_minus_dp": "-26358687/800000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "236738643/51200000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 8,
+        "fee": "1/1000",
+        "first_difference": {
+          "rounds": 13,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "197037516161/256000000000",
+            "dp_regret": "37810858641/51200000000",
+            "rule_minus_dp": "1995805739/64000000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "232401939/51200000"
+          },
+          "1/4": {
+            "rule_regret": "23379267715391/16384000000000",
+            "dp_regret": "3647898719463/2621440000000",
+            "rule_minus_dp": "2319602874989/65536000000000",
+            "rule_audits": "107366700217/32768000000",
+            "dp_audits": "132378099897/26214400000"
+          },
+          "1/2": {
+            "rule_regret": "147682259/65536000",
+            "dp_regret": "147799947/65536000",
+            "rule_minus_dp": "-14711/8192000",
+            "rule_audits": "226259/65536",
+            "dp_audits": "343947/65536"
+          },
+          "1": {
+            "rule_regret": "956399701781/256000000000",
+            "dp_regret": "193053945237/51200000000",
+            "rule_minus_dp": "-2217506101/64000000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "232401939/51200000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 8,
+        "fee": "1/100",
+        "first_difference": {
+          "rounds": 13,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "2035049969/2560000000",
+            "dp_regret": "9921315621/12800000000",
+            "rule_minus_dp": "15870889/800000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "991233771/256000000"
+          },
+          "1/4": {
+            "rule_regret": "9544967146547/6553600000000",
+            "dp_regret": "37604135010579/26214400000000",
+            "rule_minus_dp": "575733575609/26214400000000",
+            "rule_audits": "107366700217/32768000000",
+            "dp_audits": "292412379309/65536000000"
+          },
+          "1/2": {
+            "rule_regret": "14971859/6553600",
+            "dp_regret": "3763203/1638400",
+            "rule_minus_dp": "-80953/6553600",
+            "rule_audits": "226259/65536",
+            "dp_audits": "76803/16384"
+          },
+          "1": {
+            "rule_regret": "24071679563/6400000000",
+            "dp_regret": "973398363/256000000",
+            "rule_minus_dp": "-32909939/800000000",
+            "rule_audits": "718608971/256000000",
+            "dp_audits": "991233771/256000000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 8,
+        "fee": "9/725",
+        "first_difference": {
+          "rounds": 13,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "595194753807/742400000000",
+            "dp_regret": "582339936591/742400000000",
+            "rule_minus_dp": "200856519/11600000000",
+            "rule_audits": "712682067/256000000",
+            "dp_audits": "956466643/256000000"
+          },
+          "1/4": {
+            "rule_regret": "278275154891463/190054400000000",
+            "dp_regret": "1098540545926437/760217600000000",
+            "rule_minus_dp": "2912014727883/152043520000000",
+            "rule_audits": "106011226959/32768000000",
+            "dp_audits": "560979622769/131072000000"
+          },
+          "1/2": {
+            "rule_regret": "108913131/47513600",
+            "dp_regret": "219105567/95027200",
+            "rule_minus_dp": "-255861/19005440",
+            "rule_audits": "223059/65536",
+            "dp_audits": "588263/131072"
+          },
+          "1": {
+            "rule_regret": "2796918355017/742400000000",
+            "dp_regret": "565465132341/148480000000",
+            "rule_minus_dp": "-475114167/11600000000",
+            "rule_audits": "712682067/256000000",
+            "dp_audits": "956466643/256000000"
+          }
+        }
+      },
+      {
+        "horizon": 15,
+        "budget": 8,
+        "fee": "1/50",
+        "first_difference": {
+          "rounds": 13,
+          "left": 6,
+          "balance": -2,
+          "rule_buys": false,
+          "dp_buys": true
+        },
+        "by_flip": {
+          "0": {
+            "rule_regret": "21064612389/25600000000",
+            "dp_regret": "20795284229/25600000000",
+            "rule_minus_dp": "1683301/160000000",
+            "rule_audits": "712682067/256000000",
+            "dp_audits": "922977187/256000000"
+          },
+          "1/4": {
+            "rule_regret": "9756539616471/6553600000000",
+            "dp_regret": "38721104705699/26214400000000",
+            "rule_minus_dp": "61010752037/5242880000000",
+            "rule_audits": "106011226959/32768000000",
+            "dp_audits": "540996502871/131072000000"
+          },
+          "1/2": {
+            "rule_regret": "7595859/3276800",
+            "dp_regret": "15312863/6553600",
+            "rule_minus_dp": "-24229/1310720",
+            "rule_audits": "223059/65536",
+            "dp_audits": "567263/131072"
+          },
+          "1": {
+            "rule_regret": "96986115879/25600000000",
+            "dp_regret": "98096624519/25600000000",
+            "rule_minus_dp": "-6940679/160000000",
+            "rule_audits": "712682067/256000000",
+            "dp_audits": "922977187/256000000"
+          }
+        }
+      }
+    ]
+  }
+}

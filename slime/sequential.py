@@ -29,10 +29,15 @@ class Frame:
     allowed: tuple[bool, ...]
 
 
-def world(seed: int, scenario: str) -> tuple[Frame, ...]:
+def world(seed: int, scenario: str, *, period=40, phase=0) -> tuple[Frame, ...]:
     """Cria todos os resultados potenciais antes de qualquer escolha."""
+    if type(seed) is not int or seed < 0:
+        raise ValueError("semente inválida")
     if scenario not in SCENARIOS:
         raise ValueError(scenario)
+    if (type(period) is not int or type(phase) is not int or not 0 <= phase < period
+            or (scenario != "pulse" and (period != 40 or phase != 0))):
+        raise ValueError("parâmetros de inversão inválidos")
     rng = Random(seed)
     ties = Random(seed + 2**36)
     labels = [0, 1, 2, 3]
@@ -57,7 +62,7 @@ def world(seed: int, scenario: str) -> tuple[Frame, ...]:
             mu = MEANS[::-1]
         elif scenario == "drift":
             mu = tuple(a + (b-a)*(t/(STEPS-1)) for a, b in zip(MEANS, MEANS[::-1]))
-        elif scenario == "pulse" and t//40 % 2:
+        elif scenario == "pulse" and (t+phase)//period % 2:
             mu = MEANS[::-1]
         allowed = (True,) * 4
         if scenario == "veto":
@@ -208,6 +213,9 @@ def evaluate(blocks, seeds, reference):
 
 
 def benchmark(dev=DEV, test=TEST):
+    dev, test = tuple(dev), tuple(test)
+    if any(type(s) is not int or s < 0 for s in dev + test):
+        raise ValueError("use sementes inteiras não negativas")
     if set(dev) & set(test) or len(set(dev)) != len(dev) or len(set(test)) != len(test):
         raise ValueError("sementes repetidas ou vazamento entre conjuntos")
     if not dev or len(test) < 2:

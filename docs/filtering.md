@@ -32,3 +32,52 @@ Usar as sementes de desenvolvimento 71000 a 71005 e reservar 72000 a 72095 para 
 Calcular médias pareadas por bloco de semente, com pesos iguais para as seis famílias e os dois níveis de contaminação. Na comparação primária, exigir ganho líquido médio de `exact_filter` contra cada controle com limite inferior acima de 0,02 ponto. Usar a média das diferenças por bloco ±2,50 erros padrão, banda simultânea aproximada para os quatro contrastes. Exigir também que nenhuma família perca em média mais de 0,20 ponto para `size`, com os dois níveis de contaminação igualmente ponderados. Relatar derrotas, falsos descartes e esgotamentos. Os demais preços são análises de sensibilidade.
 
 O ganho de `exact_filter` sobre `size` em uma mistura com fração r de instâncias contaminadas será (1 − r) × ganho limpo + r × ganho contaminado. Estimar para cada preço o cruzamento com zero, se existir entre 0 e 1. Essa análise não produz novos dados independentes. Verificar que os planos exatos sem teto de busca atribuem o mesmo valor ao problema com e sem distrações. Como o produto das probabilidades condicionais vale no modelo, um sensor constante no suporte inicial não altera o posterior em nenhum ramo alcançável e só pode gastar recursos. O argumento não vale para probabilidades próximas porém diferentes, nem para sensores com dependências condicionais ocultas.
+
+### Sensibilidade acrescentada após o desenvolvimento
+
+Nos seis blocos de desenvolvimento, a família de código respondeu pela maior parte do ganho sobre a seleção por tamanho. Antes de avaliar as sementes finais, acrescentamos um diagnóstico de concentração. Excluir por vez cada uma das seis famílias, reponderar igualmente as outras cinco e recalcular o ganho médio e o limiar de contaminação frente a `size`. O diagnóstico é exploratório, não muda os critérios e não conta como seis novas amostras.
+
+## Resultado
+
+**A filtragem exata passou nos critérios desta mistura, com uma ressalva de concentração.** Em 576 pares, o valor ótimo sem teto foi idêntico antes e depois de acrescentar as distrações. Com teto, preço de 0,01 e metade dos problemas contaminados, a seleção por tamanho com filtragem rendeu 4,27194 pontos líquidos por caso. O mesmo seletor sem filtro rendeu 3,43711. Não houve esgotamento de busca por nenhuma das cinco políticas no cenário primário.
+
+| Comparador | Diferença líquida média | Banda aproximada | Blocos melhores / iguais / piores |
+|---|---:|---:|---:|
+| Ação imediata | +3,06971 | +2,90485 a +3,23458 | 96 / 0 / 0 |
+| Só tamanho | +0,83482 | +0,78208 a +0,88757 | 96 / 0 / 0 |
+| Seletor completo | +0,84399 | +0,79124 a +0,89674 | 96 / 0 / 0 |
+| Filtro aproximado | +0,43526 | +0,36520 a +0,50532 | 96 / 0 / 0 |
+
+Cada bloco reúne 12 problemas. Ganhar em todos os blocos não implica ganhar em cada problema. **O filtro exato perdeu em todos os 576 casos limpos contra a regra por tamanho**, pois escolheu o mesmo plano e pagou uma inspeção adicional. Na mistura primária, perdeu nas famílias de dominância (−0,015) e fora do suporte (−0,00167), dentro da tolerância fixada.
+
+### Quando a inspeção se paga
+
+A última coluna indica o ponto de equilíbrio estimado da fração de problemas com as duas distrações, mantendo as seis famílias igualmente ponderadas. Em cada preço o sinal passa a positivo apenas acima da fração indicada. A comparação é contra a mesma regra por tamanho, com os demais custos mantidos fixos.
+
+| Preço | Ganho nos limpos | Ganho nos contaminados | Contaminação de equilíbrio |
+|---|---:|---:|---:|
+| 0 | 0 | +1,74501 | 0% |
+| 0,01 | −0,03333 | +1,70298 | 1,92% |
+| 0,05 | −0,16667 | +1,53485 | 9,80% |
+| 0,20 | −0,66667 | +0,90438 | 42,43% |
+
+A família de código responde por cerca de 96% do ganho médio primário contra `size`. Retirá-la diminui o ganho de 0,83482 para 0,03704 e eleva a fração de equilíbrio de 1,92% para 23,18%. A frequência de tarefas que exigem sinais complementares muda a conclusão. Ao preço de 0,20, mesmo superando `size` na mistura, o filtro rende −1,36011 ponto líquido contra +0,82222 da ação imediata. O custo de escolher o método pode dominar o problema.
+
+### Por que uma tolerância pequena pode destruir valor
+
+O filtro aproximado descartou 192 sinais não constantes, um em cada versão da família de alto valor. Nos 192 casos o ótimo caiu. O filtro exato removeu somente as 1.152 distrações. Com estados equiprováveis e ganhos opostos de módulo R, a diferença d entre probabilidades de resposta positiva dá uma utilidade esperada de R × d / 2 antes da taxa, ao agir apenas após um sim. Mesmo d de 0,01 com R de 100 produz 0,50 ponto bruto, acima da taxa de 0,25. Nesse domínio, julgar um sinal pela variação isolada ignora o valor das consequências.
+
+Essas conclusões pressupõem que as probabilidades, o suporte e a estrutura de independência são conhecidos. Uma probabilidade estimada como zero pode esconder um estado real. A mistura aqui foi desenhada para testar um defeito específico. Os níveis de contaminação de equilíbrio são interpolados entre pares gerados, sem previsão sobre frequências externas.
+
+## Reprodução
+
+A [implementação](../slime/filtering.py) expõe `run(problem, price, policy="exact_filter", max_states=32)`, com preço inteiro ou fração exata, e `screen(problem)` para inspecionar as remoções. O [relatório](../reports/filtering.json) preserva as médias por preço e as seis análises de omissão. Os [testes](../tests/test_filtering.py) conferem o limite inclusivo, o suporte, o custo de verificar problemas limpos e a cobrança de tentativas abandonadas.
+
+```sh
+python3 -m unittest tests.test_filtering
+python3 -m slime.filtering
+```
+
+## Verificação posterior no roteador
+
+O ensaio congelado acima usa a busca original. No [roteador](../slime/router.py), a [expansão adiada](ranking.md) reduz o trabalho do controle de um passo. Repetimos a comparação ao preço primário nos mesmos 1.152 problemas e nas cinco políticas. As 5.760 árvores coincidiram com as originais. As regras `size` e `adaptive` economizaram 11,96 pontos cada, somados em 67 casos contaminados. O custo dos filtros permaneceu igual. O ganho de `exact_filter` sobre `size` passou a **0,82444** na mistura primária. O cruzamento estimado passou a **1,94%** de contaminação. Este é um diagnóstico da implementação nos mesmos dados. O [teste de integração](../tests/test_dispatch.py) verifica essas árvores e os custos.
