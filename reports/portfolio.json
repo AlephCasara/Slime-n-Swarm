@@ -1,0 +1,1294 @@
+{
+  "design": {
+    "seeds": [
+      63000,
+      63001,
+      63002,
+      63003,
+      63004,
+      63005,
+      63006,
+      63007,
+      63008,
+      63009,
+      63010,
+      63011,
+      63012,
+      63013,
+      63014,
+      63015,
+      63016,
+      63017,
+      63018,
+      63019,
+      63020,
+      63021,
+      63022,
+      63023,
+      63024,
+      63025,
+      63026,
+      63027,
+      63028,
+      63029,
+      63030,
+      63031,
+      63032,
+      63033,
+      63034,
+      63035,
+      63036,
+      63037,
+      63038,
+      63039,
+      63040,
+      63041,
+      63042,
+      63043,
+      63044,
+      63045,
+      63046,
+      63047,
+      63048,
+      63049,
+      63050,
+      63051,
+      63052,
+      63053,
+      63054,
+      63055,
+      63056,
+      63057,
+      63058,
+      63059,
+      63060,
+      63061,
+      63062,
+      63063,
+      63064,
+      63065,
+      63066,
+      63067,
+      63068,
+      63069,
+      63070,
+      63071,
+      63072,
+      63073,
+      63074,
+      63075,
+      63076,
+      63077,
+      63078,
+      63079,
+      63080,
+      63081,
+      63082,
+      63083,
+      63084,
+      63085,
+      63086,
+      63087,
+      63088,
+      63089,
+      63090,
+      63091,
+      63092,
+      63093,
+      63094,
+      63095,
+      63096,
+      63097,
+      63098,
+      63099,
+      63100,
+      63101,
+      63102,
+      63103,
+      63104,
+      63105,
+      63106,
+      63107,
+      63108,
+      63109,
+      63110,
+      63111,
+      63112,
+      63113,
+      63114,
+      63115,
+      63116,
+      63117,
+      63118,
+      63119,
+      63120,
+      63121,
+      63122,
+      63123,
+      63124,
+      63125,
+      63126,
+      63127
+    ],
+    "state_limit": 32,
+    "families": [
+      "dominance",
+      "complement",
+      "resources",
+      "strong",
+      "decoy",
+      "noisy"
+    ],
+    "mix": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "shift": [
+      1,
+      1,
+      1,
+      1,
+      4,
+      4
+    ],
+    "primary_price": "1/100",
+    "unit": "state expansion, terminal evaluation or information bound",
+    "band": "paired mean +/- 2.50 standard errors by seed"
+  },
+  "prices": {
+    "0": {
+      "balanced": {
+        "mean_net": {
+          "stop": 4.74272833,
+          "myopic": 5.37655619,
+          "pruned": 5.7162077,
+          "size": 5.97748157,
+          "adaptive": 5.97748157,
+          "ceiling": 5.97819573
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 1.23475324,
+            "band": [
+              1.14720063,
+              1.32230585
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "myopic": {
+            "mean": 0.60092538,
+            "band": [
+              0.53603518,
+              0.66581558
+            ],
+            "wins": 120,
+            "ties": 8,
+            "losses": 0
+          },
+          "pruned": {
+            "mean": 0.26127387,
+            "band": [
+              0.2188661,
+              0.30368165
+            ],
+            "wins": 110,
+            "ties": 18,
+            "losses": 0
+          },
+          "size": {
+            "mean": 0.0,
+            "band": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 128,
+            "losses": 0
+          }
+        },
+        "regret": {
+          "stop": 1.23546739,
+          "myopic": 0.60163953,
+          "pruned": 0.26198803,
+          "size": 0.00071416,
+          "adaptive": 0.00071416
+        }
+      },
+      "shifted": {
+        "mean_net": {
+          "stop": 4.31411889,
+          "myopic": 4.97603356,
+          "pruned": 4.80085858,
+          "size": 5.27649625,
+          "adaptive": 5.27649625,
+          "ceiling": 5.27685333
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.96237736,
+            "band": [
+              0.87972753,
+              1.04502718
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "myopic": {
+            "mean": 0.30046269,
+            "band": [
+              0.26801759,
+              0.33290779
+            ],
+            "wins": 120,
+            "ties": 8,
+            "losses": 0
+          },
+          "pruned": {
+            "mean": 0.47563768,
+            "band": [
+              0.40737181,
+              0.54390354
+            ],
+            "wins": 110,
+            "ties": 18,
+            "losses": 0
+          },
+          "size": {
+            "mean": 0.0,
+            "band": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "ties": 128,
+            "losses": 0
+          }
+        },
+        "regret": {
+          "stop": 0.96273444,
+          "myopic": 0.30081977,
+          "pruned": 0.47599475,
+          "size": 0.00035708,
+          "adaptive": 0.00035708
+        }
+      },
+      "work": {
+        "stop": {
+          "routed": {
+            "stop": 768,
+            "myopic": 0,
+            "pruned": 0
+          },
+          "exhausted": 0,
+          "mean_states": 1.0,
+          "mean_search_units": 2.0,
+          "selector_units": 0,
+          "mean_fees": 0.0,
+          "mean_value": 4.74272833
+        },
+        "myopic": {
+          "routed": {
+            "stop": 0,
+            "myopic": 768,
+            "pruned": 0
+          },
+          "exhausted": 3,
+          "mean_states": 2.80859375,
+          "mean_search_units": 20.28776042,
+          "selector_units": 0,
+          "mean_fees": 0.09682416,
+          "mean_value": 5.37655619
+        },
+        "pruned": {
+          "routed": {
+            "stop": 0,
+            "myopic": 0,
+            "pruned": 768
+          },
+          "exhausted": 267,
+          "mean_states": 18.16276042,
+          "mean_search_units": 58.421875,
+          "selector_units": 0,
+          "mean_fees": 0.50130167,
+          "mean_value": 5.7162077
+        },
+        "size": {
+          "routed": {
+            "stop": 0,
+            "myopic": 454,
+            "pruned": 314
+          },
+          "exhausted": 3,
+          "mean_states": 7.765625,
+          "mean_search_units": 33.3359375,
+          "selector_units": 1,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        },
+        "adaptive": {
+          "routed": {
+            "stop": 157,
+            "myopic": 359,
+            "pruned": 252
+          },
+          "exhausted": 3,
+          "mean_states": 7.765625,
+          "mean_search_units": 32.02083333,
+          "selector_units": 3,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        }
+      },
+      "families": {
+        "dominance": {
+          "mean_net": {
+            "stop": 9.0,
+            "myopic": 9.0,
+            "pruned": 9.0,
+            "size": 9.0,
+            "adaptive": 9.0
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.0,
+          "worst_seed": 63000,
+          "requested": "stop",
+          "mean_regret": 0.0
+        },
+        "complement": {
+          "mean_net": {
+            "stop": 6.59375,
+            "myopic": 6.59375,
+            "pruned": 10.19921875,
+            "size": 10.19921875,
+            "adaptive": 10.19921875
+          },
+          "best_control": "pruned",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.0,
+          "worst_seed": 63000,
+          "requested": "pruned",
+          "mean_regret": 0.0
+        },
+        "resources": {
+          "mean_net": {
+            "stop": 2.45839623,
+            "myopic": 2.71406548,
+            "pruned": 2.70316405,
+            "size": 2.714149,
+            "adaptive": 2.714149
+          },
+          "best_control": "size",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.18382353,
+          "worst_seed": 63095,
+          "requested": "myopic",
+          "mean_regret": 0.00428493
+        },
+        "strong": {
+          "mean_net": {
+            "stop": 2.63320486,
+            "myopic": 4.8004998,
+            "pruned": 4.62384447,
+            "size": 4.8004998,
+            "adaptive": 4.8004998
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.0,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 0.0
+        },
+        "decoy": {
+          "mean_net": {
+            "stop": 6.5,
+            "myopic": 6.5,
+            "pruned": 6.5,
+            "size": 6.5,
+            "adaptive": 6.5
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.0,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 0.0
+        },
+        "noisy": {
+          "mean_net": {
+            "stop": 1.27101891,
+            "myopic": 2.65102187,
+            "pruned": 1.27101891,
+            "size": 2.65102187,
+            "adaptive": 2.65102187
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": 0.0,
+          "worst_regret": 0.0,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 0.0
+        }
+      }
+    },
+    "1/100": {
+      "balanced": {
+        "mean_net": {
+          "stop": 4.72272833,
+          "myopic": 5.17367859,
+          "pruned": 5.13198895,
+          "size": 5.6341222,
+          "adaptive": 5.62875761,
+          "ceiling": 5.70975167
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.90602928,
+            "band": [
+              0.81922816,
+              0.9928304
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "myopic": {
+            "mean": 0.45507902,
+            "band": [
+              0.38917339,
+              0.52098466
+            ],
+            "wins": 116,
+            "ties": 0,
+            "losses": 12
+          },
+          "pruned": {
+            "mean": 0.49676867,
+            "band": [
+              0.44748494,
+              0.54605239
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": -0.00536458,
+            "band": [
+              -0.00810617,
+              -0.00262299
+            ],
+            "wins": 11,
+            "ties": 3,
+            "losses": 114
+          }
+        },
+        "regret": {
+          "stop": 0.98702333,
+          "myopic": 0.53607308,
+          "pruned": 0.57776272,
+          "size": 0.07562947,
+          "adaptive": 0.08099406
+        }
+      },
+      "shifted": {
+        "mean_net": {
+          "stop": 4.29411889,
+          "myopic": 4.70717289,
+          "pruned": 4.01976483,
+          "size": 4.93239469,
+          "adaptive": 4.9197124,
+          "ceiling": 5.01085846
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": 0.6255935,
+            "band": [
+              0.54326517,
+              0.70792184
+            ],
+            "wins": 122,
+            "ties": 0,
+            "losses": 6
+          },
+          "myopic": {
+            "mean": 0.21253951,
+            "band": [
+              0.17958669,
+              0.24549233
+            ],
+            "wins": 115,
+            "ties": 0,
+            "losses": 13
+          },
+          "pruned": {
+            "mean": 0.89994757,
+            "band": [
+              0.82912315,
+              0.970772
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": -0.01268229,
+            "band": [
+              -0.01405309,
+              -0.0113115
+            ],
+            "wins": 3,
+            "ties": 0,
+            "losses": 125
+          }
+        },
+        "regret": {
+          "stop": 0.71673957,
+          "myopic": 0.30368558,
+          "pruned": 0.99109364,
+          "size": 0.07846377,
+          "adaptive": 0.09114607
+        }
+      },
+      "work": {
+        "stop": {
+          "routed": {
+            "stop": 768,
+            "myopic": 0,
+            "pruned": 0
+          },
+          "exhausted": 0,
+          "mean_states": 1.0,
+          "mean_search_units": 2.0,
+          "selector_units": 0,
+          "mean_fees": 0.0,
+          "mean_value": 4.74272833
+        },
+        "myopic": {
+          "routed": {
+            "stop": 0,
+            "myopic": 768,
+            "pruned": 0
+          },
+          "exhausted": 3,
+          "mean_states": 2.80859375,
+          "mean_search_units": 20.28776042,
+          "selector_units": 0,
+          "mean_fees": 0.09682416,
+          "mean_value": 5.37655619
+        },
+        "pruned": {
+          "routed": {
+            "stop": 0,
+            "myopic": 0,
+            "pruned": 768
+          },
+          "exhausted": 267,
+          "mean_states": 18.16276042,
+          "mean_search_units": 58.421875,
+          "selector_units": 0,
+          "mean_fees": 0.50130167,
+          "mean_value": 5.7162077
+        },
+        "size": {
+          "routed": {
+            "stop": 0,
+            "myopic": 454,
+            "pruned": 314
+          },
+          "exhausted": 3,
+          "mean_states": 7.765625,
+          "mean_search_units": 33.3359375,
+          "selector_units": 1,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        },
+        "adaptive": {
+          "routed": {
+            "stop": 158,
+            "myopic": 372,
+            "pruned": 238
+          },
+          "exhausted": 3,
+          "mean_states": 7.69661458,
+          "mean_search_units": 31.87239583,
+          "selector_units": 3,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        }
+      },
+      "families": {
+        "dominance": {
+          "mean_net": {
+            "stop": 8.98,
+            "myopic": 8.89851562,
+            "pruned": 8.93890625,
+            "size": 8.89726562,
+            "adaptive": 8.95
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.03,
+          "worst_regret": 0.03,
+          "worst_seed": 63000,
+          "requested": "stop",
+          "mean_regret": 0.03
+        },
+        "complement": {
+          "mean_net": {
+            "stop": 6.57375,
+            "myopic": 6.51375,
+            "pruned": 9.38921875,
+            "size": 9.37921875,
+            "adaptive": 9.35921875
+          },
+          "best_control": "pruned",
+          "adaptive_minus_best": -0.03,
+          "worst_regret": 0.82,
+          "worst_seed": 63002,
+          "requested": "pruned",
+          "mean_regret": 0.08617187
+        },
+        "resources": {
+          "mean_net": {
+            "stop": 2.43839623,
+            "myopic": 2.60750298,
+            "pruned": 2.52730467,
+            "size": 2.557274,
+            "adaptive": 2.54899275
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": -0.05851023,
+          "worst_regret": 0.64930921,
+          "worst_seed": 63021,
+          "requested": "pruned",
+          "mean_regret": 0.10016506
+        },
+        "strong": {
+          "mean_net": {
+            "stop": 2.61320486,
+            "myopic": 4.54096855,
+            "pruned": 4.1214226,
+            "size": 4.50964043,
+            "adaptive": 4.4929998
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": -0.04796875,
+          "worst_regret": 0.23,
+          "worst_seed": 63026,
+          "requested": "pruned",
+          "mean_regret": 0.06703125
+        },
+        "decoy": {
+          "mean_net": {
+            "stop": 6.48,
+            "myopic": 6.4,
+            "pruned": 5.51648438,
+            "size": 6.39,
+            "adaptive": 6.37
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.11,
+          "worst_regret": 0.11,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 0.11
+        },
+        "noisy": {
+          "mean_net": {
+            "stop": 1.25101891,
+            "myopic": 2.08133437,
+            "pruned": 0.29859704,
+            "size": 2.07133437,
+            "adaptive": 2.05133437
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": -0.03,
+          "worst_regret": 1.57,
+          "worst_seed": 63098,
+          "requested": "myopic",
+          "mean_regret": 0.09259615
+        }
+      }
+    },
+    "1/20": {
+      "balanced": {
+        "mean_net": {
+          "stop": 4.64272833,
+          "myopic": 4.36216817,
+          "pruned": 2.79511395,
+          "size": 4.2606847,
+          "adaptive": 4.3689992,
+          "ceiling": 4.96638198
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": -0.27372913,
+            "band": [
+              -0.36591496,
+              -0.1815433
+            ],
+            "wins": 35,
+            "ties": 0,
+            "losses": 93
+          },
+          "myopic": {
+            "mean": 0.00683103,
+            "band": [
+              -0.0372571,
+              0.05091917
+            ],
+            "wins": 50,
+            "ties": 1,
+            "losses": 77
+          },
+          "pruned": {
+            "mean": 1.57388526,
+            "band": [
+              1.4475895,
+              1.70018101
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": 0.10831451,
+            "band": [
+              0.05763893,
+              0.15899008
+            ],
+            "wins": 69,
+            "ties": 5,
+            "losses": 54
+          }
+        },
+        "regret": {
+          "stop": 0.32365365,
+          "myopic": 0.60421381,
+          "pruned": 2.17126803,
+          "size": 0.70569728,
+          "adaptive": 0.59738278
+        }
+      },
+      "shifted": {
+        "mean_net": {
+          "stop": 4.21411889,
+          "myopic": 3.63173018,
+          "pruned": 0.89538983,
+          "size": 3.55598844,
+          "adaptive": 3.56092694,
+          "ceiling": 4.42136735
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": -0.65319195,
+            "band": [
+              -0.80326004,
+              -0.50312386
+            ],
+            "wins": 18,
+            "ties": 0,
+            "losses": 110
+          },
+          "myopic": {
+            "mean": -0.07080323,
+            "band": [
+              -0.09301604,
+              -0.04859042
+            ],
+            "wins": 30,
+            "ties": 0,
+            "losses": 98
+          },
+          "pruned": {
+            "mean": 2.66553712,
+            "band": [
+              2.50342992,
+              2.82764432
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": 0.0049385,
+            "band": [
+              -0.02063297,
+              0.03050997
+            ],
+            "wins": 44,
+            "ties": 1,
+            "losses": 83
+          }
+        },
+        "regret": {
+          "stop": 0.20724846,
+          "myopic": 0.78963717,
+          "pruned": 3.52597752,
+          "size": 0.86537891,
+          "adaptive": 0.86044041
+        }
+      },
+      "work": {
+        "stop": {
+          "routed": {
+            "stop": 768,
+            "myopic": 0,
+            "pruned": 0
+          },
+          "exhausted": 0,
+          "mean_states": 1.0,
+          "mean_search_units": 2.0,
+          "selector_units": 0,
+          "mean_fees": 0.0,
+          "mean_value": 4.74272833
+        },
+        "myopic": {
+          "routed": {
+            "stop": 0,
+            "myopic": 768,
+            "pruned": 0
+          },
+          "exhausted": 3,
+          "mean_states": 2.80859375,
+          "mean_search_units": 20.28776042,
+          "selector_units": 0,
+          "mean_fees": 0.09682416,
+          "mean_value": 5.37655619
+        },
+        "pruned": {
+          "routed": {
+            "stop": 0,
+            "myopic": 0,
+            "pruned": 768
+          },
+          "exhausted": 267,
+          "mean_states": 18.16276042,
+          "mean_search_units": 58.421875,
+          "selector_units": 0,
+          "mean_fees": 0.50130167,
+          "mean_value": 5.7162077
+        },
+        "size": {
+          "routed": {
+            "stop": 0,
+            "myopic": 454,
+            "pruned": 314
+          },
+          "exhausted": 3,
+          "mean_states": 7.765625,
+          "mean_search_units": 33.3359375,
+          "selector_units": 1,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        },
+        "adaptive": {
+          "routed": {
+            "stop": 171,
+            "myopic": 468,
+            "pruned": 129
+          },
+          "exhausted": 3,
+          "mean_states": 6.26953125,
+          "mean_search_units": 28.10026042,
+          "selector_units": 3,
+          "mean_fees": 0.46921999,
+          "mean_value": 5.92401222
+        }
+      },
+      "families": {
+        "dominance": {
+          "mean_net": {
+            "stop": 8.9,
+            "myopic": 8.49257812,
+            "pruned": 8.69453125,
+            "size": 8.48632812,
+            "adaptive": 8.75
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.15,
+          "worst_regret": 0.15,
+          "worst_seed": 63000,
+          "requested": "stop",
+          "mean_regret": 0.15
+        },
+        "complement": {
+          "mean_net": {
+            "stop": 6.49375,
+            "myopic": 6.19375,
+            "pruned": 6.14921875,
+            "size": 6.09921875,
+            "adaptive": 6.50859375
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": 0.01484375,
+          "worst_regret": 2.6,
+          "worst_seed": 63006,
+          "requested": "pruned",
+          "mean_regret": 0.50585938
+        },
+        "resources": {
+          "mean_net": {
+            "stop": 2.35839623,
+            "myopic": 2.18125298,
+            "pruned": 1.82386717,
+            "size": 1.929774,
+            "adaptive": 2.04179985
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.31659638,
+          "worst_regret": 1.44583333,
+          "worst_seed": 63066,
+          "requested": "myopic",
+          "mean_regret": 0.40352416
+        },
+        "strong": {
+          "mean_net": {
+            "stop": 2.53320486,
+            "myopic": 3.50284355,
+            "pruned": 2.1117351,
+            "size": 3.34620293,
+            "adaptive": 3.40789224
+          },
+          "best_control": "myopic",
+          "adaptive_minus_best": -0.09495132,
+          "worst_regret": 0.9,
+          "worst_seed": 63057,
+          "requested": "myopic",
+          "mean_regret": 0.27791705
+        },
+        "decoy": {
+          "mean_net": {
+            "stop": 6.4,
+            "myopic": 6.0,
+            "pruned": 1.58242188,
+            "size": 5.95,
+            "adaptive": 5.85
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.55,
+          "worst_regret": 0.55,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 0.55
+        },
+        "noisy": {
+          "mean_net": {
+            "stop": 1.17101891,
+            "myopic": -0.19741563,
+            "pruned": -3.59109046,
+            "size": -0.24741563,
+            "adaptive": -0.34429063
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -1.51530954,
+          "worst_regret": 7.85,
+          "worst_seed": 63098,
+          "requested": "myopic",
+          "mean_regret": 1.69699607
+        }
+      }
+    },
+    "1/5": {
+      "balanced": {
+        "mean_net": {
+          "stop": 4.34272833,
+          "myopic": 1.31900411,
+          "pruned": -5.9681673,
+          "size": -0.88970593,
+          "adaptive": 1.95570605,
+          "ceiling": 4.3555546
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": -2.38702229,
+            "band": [
+              -2.69872299,
+              -2.07532159
+            ],
+            "wins": 0,
+            "ties": 0,
+            "losses": 128
+          },
+          "myopic": {
+            "mean": 0.63670194,
+            "band": [
+              0.40605958,
+              0.8673443
+            ],
+            "wins": 85,
+            "ties": 3,
+            "losses": 40
+          },
+          "pruned": {
+            "mean": 7.92387335,
+            "band": [
+              7.4460692,
+              8.4016775
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": 2.84541197,
+            "band": [
+              2.58113685,
+              3.1096871
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "regret": {
+          "stop": 0.01282626,
+          "myopic": 3.03655049,
+          "pruned": 10.3237219,
+          "size": 5.24526053,
+          "adaptive": 2.39984855
+        }
+      },
+      "shifted": {
+        "mean_net": {
+          "stop": 3.91411889,
+          "myopic": -0.40117998,
+          "pruned": -10.82101642,
+          "size": -1.605535,
+          "adaptive": 0.42007115,
+          "ceiling": 3.92053203
+        },
+        "adaptive_minus_control": {
+          "stop": {
+            "mean": -3.49404774,
+            "band": [
+              -4.10143113,
+              -2.88666435
+            ],
+            "wins": 0,
+            "ties": 0,
+            "losses": 128
+          },
+          "myopic": {
+            "mean": 0.82125113,
+            "band": [
+              0.39239097,
+              1.25011129
+            ],
+            "wins": 59,
+            "ties": 0,
+            "losses": 69
+          },
+          "pruned": {
+            "mean": 11.24108758,
+            "band": [
+              10.57687659,
+              11.90529856
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          },
+          "size": {
+            "mean": 2.02560615,
+            "band": [
+              1.58820687,
+              2.46300542
+            ],
+            "wins": 128,
+            "ties": 0,
+            "losses": 0
+          }
+        },
+        "regret": {
+          "stop": 0.00641313,
+          "myopic": 4.321712,
+          "pruned": 14.74154845,
+          "size": 5.52606702,
+          "adaptive": 3.50046087
+        }
+      },
+      "work": {
+        "stop": {
+          "routed": {
+            "stop": 768,
+            "myopic": 0,
+            "pruned": 0
+          },
+          "exhausted": 0,
+          "mean_states": 1.0,
+          "mean_search_units": 2.0,
+          "selector_units": 0,
+          "mean_fees": 0.0,
+          "mean_value": 4.74272833
+        },
+        "myopic": {
+          "routed": {
+            "stop": 0,
+            "myopic": 768,
+            "pruned": 0
+          },
+          "exhausted": 3,
+          "mean_states": 2.80859375,
+          "mean_search_units": 20.28776042,
+          "selector_units": 0,
+          "mean_fees": 0.09682416,
+          "mean_value": 5.37655619
+        },
+        "pruned": {
+          "routed": {
+            "stop": 0,
+            "myopic": 0,
+            "pruned": 768
+          },
+          "exhausted": 267,
+          "mean_states": 18.16276042,
+          "mean_search_units": 58.421875,
+          "selector_units": 0,
+          "mean_fees": 0.50130167,
+          "mean_value": 5.7162077
+        },
+        "size": {
+          "routed": {
+            "stop": 0,
+            "myopic": 454,
+            "pruned": 314
+          },
+          "exhausted": 3,
+          "mean_states": 7.765625,
+          "mean_search_units": 33.3359375,
+          "selector_units": 1,
+          "mean_fees": 0.54809776,
+          "mean_value": 5.97748157
+        },
+        "adaptive": {
+          "routed": {
+            "stop": 319,
+            "myopic": 441,
+            "pruned": 8
+          },
+          "exhausted": 1,
+          "mean_states": 2.19661458,
+          "mean_search_units": 13.30078125,
+          "selector_units": 3,
+          "mean_fees": 0.05653225,
+          "mean_value": 5.2158623
+        }
+      },
+      "families": {
+        "dominance": {
+          "mean_net": {
+            "stop": 8.6,
+            "myopic": 6.9703125,
+            "pruned": 7.778125,
+            "size": 6.9453125,
+            "adaptive": 8.0
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -0.6,
+          "worst_regret": 0.6,
+          "worst_seed": 63000,
+          "requested": "stop",
+          "mean_regret": 0.6
+        },
+        "complement": {
+          "mean_net": {
+            "stop": 6.19375,
+            "myopic": 4.99375,
+            "pruned": -6.00078125,
+            "size": -6.20078125,
+            "adaptive": 4.39375
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -1.8,
+          "worst_regret": 1.8,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 1.8
+        },
+        "resources": {
+          "mean_net": {
+            "stop": 2.05839623,
+            "myopic": 0.58281548,
+            "pruned": -0.81402345,
+            "size": -0.423351,
+            "adaptive": 0.74065301
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -1.31774322,
+          "worst_regret": 5.71764706,
+          "worst_seed": 63003,
+          "requested": "myopic",
+          "mean_regret": 1.32583981
+        },
+        "strong": {
+          "mean_net": {
+            "stop": 2.23320486,
+            "myopic": -0.3901252,
+            "pruned": -5.42459303,
+            "size": -1.0166877,
+            "adaptive": 0.83096075
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -1.40224411,
+          "worst_regret": 3.99285714,
+          "worst_seed": 63056,
+          "requested": "myopic",
+          "mean_regret": 1.4711051
+        },
+        "decoy": {
+          "mean_net": {
+            "stop": 6.1,
+            "myopic": 4.5,
+            "pruned": -13.1703125,
+            "size": 4.3,
+            "adaptive": 3.9
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -2.2,
+          "worst_regret": 2.2,
+          "worst_seed": 63000,
+          "requested": "myopic",
+          "mean_regret": 2.2
+        },
+        "noisy": {
+          "mean_net": {
+            "stop": 0.87101891,
+            "myopic": -8.74272813,
+            "pruned": -18.17741859,
+            "size": -8.94272813,
+            "adaptive": -6.13112748
+          },
+          "best_control": "stop",
+          "adaptive_minus_best": -7.0021464,
+          "worst_regret": 35.24090909,
+          "worst_seed": 63104,
+          "requested": "myopic",
+          "mean_regret": 7.0021464
+        }
+      }
+    }
+  },
+  "criteria": {
+    "primary_lower_above_0.02": false,
+    "no_shift_mean_loss": false,
+    "family_margin_0.20": true
+  },
+  "passed": false,
+  "post_hoc_decoy": {
+    "mean_gap_to_unrestricted_value": 3.3359375,
+    "mean_gap_without_coin": 0.0,
+    "strict_value_losses": 124,
+    "net_improvements_without_coin": 119,
+    "mean_net_change_without_coin": 2.6259375,
+    "worst_net_change_without_coin": -0.71
+  }
+}

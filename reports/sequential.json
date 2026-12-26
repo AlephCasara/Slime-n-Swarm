@@ -1,0 +1,2165 @@
+{
+  "design": {
+    "dev": [
+      71000,
+      71001,
+      71002,
+      71003,
+      71004,
+      71005,
+      71006,
+      71007,
+      71008,
+      71009,
+      71010,
+      71011,
+      71012,
+      71013,
+      71014,
+      71015,
+      71016,
+      71017,
+      71018,
+      71019,
+      71020,
+      71021,
+      71022,
+      71023,
+      71024,
+      71025,
+      71026,
+      71027,
+      71028,
+      71029,
+      71030,
+      71031
+    ],
+    "test": [
+      74000,
+      74001,
+      74002,
+      74003,
+      74004,
+      74005,
+      74006,
+      74007,
+      74008,
+      74009,
+      74010,
+      74011,
+      74012,
+      74013,
+      74014,
+      74015,
+      74016,
+      74017,
+      74018,
+      74019,
+      74020,
+      74021,
+      74022,
+      74023,
+      74024,
+      74025,
+      74026,
+      74027,
+      74028,
+      74029,
+      74030,
+      74031,
+      74032,
+      74033,
+      74034,
+      74035,
+      74036,
+      74037,
+      74038,
+      74039,
+      74040,
+      74041,
+      74042,
+      74043,
+      74044,
+      74045,
+      74046,
+      74047,
+      74048,
+      74049,
+      74050,
+      74051,
+      74052,
+      74053,
+      74054,
+      74055,
+      74056,
+      74057,
+      74058,
+      74059,
+      74060,
+      74061,
+      74062,
+      74063,
+      74064,
+      74065,
+      74066,
+      74067,
+      74068,
+      74069,
+      74070,
+      74071,
+      74072,
+      74073,
+      74074,
+      74075,
+      74076,
+      74077,
+      74078,
+      74079,
+      74080,
+      74081,
+      74082,
+      74083,
+      74084,
+      74085,
+      74086,
+      74087,
+      74088,
+      74089,
+      74090,
+      74091,
+      74092,
+      74093,
+      74094,
+      74095,
+      74096,
+      74097,
+      74098,
+      74099,
+      74100,
+      74101,
+      74102,
+      74103,
+      74104,
+      74105,
+      74106,
+      74107,
+      74108,
+      74109,
+      74110,
+      74111,
+      74112,
+      74113,
+      74114,
+      74115,
+      74116,
+      74117,
+      74118,
+      74119,
+      74120,
+      74121,
+      74122,
+      74123,
+      74124,
+      74125,
+      74126,
+      74127,
+      74128,
+      74129,
+      74130,
+      74131,
+      74132,
+      74133,
+      74134,
+      74135,
+      74136,
+      74137,
+      74138,
+      74139,
+      74140,
+      74141,
+      74142,
+      74143,
+      74144,
+      74145,
+      74146,
+      74147,
+      74148,
+      74149,
+      74150,
+      74151,
+      74152,
+      74153,
+      74154,
+      74155,
+      74156,
+      74157,
+      74158,
+      74159
+    ],
+    "steps": 320,
+    "inspection_cost": 0.02,
+    "change_cost": 0.2,
+    "shifted_4x": [
+      "censor",
+      "proxy",
+      "pulse"
+    ]
+  },
+  "development": {
+    "uniform": 87.3915073,
+    "greedy": 61.85038,
+    "ucb": 50.6761799,
+    "thompson": 52.5524413,
+    "base": 40.7380795,
+    "window": 49.2877303,
+    "periodic": 49.188265
+  },
+  "reference": "base",
+  "prices": {
+    "0": {
+      "loss": {
+        "uniform": 86.9730074,
+        "greedy": 67.0745035,
+        "ucb": 50.7847148,
+        "thompson": 52.0768342,
+        "base": 41.585893,
+        "window": 49.3491985,
+        "periodic": 49.2442281,
+        "cut_only": 42.8732132,
+        "adaptive": 43.3425573
+      },
+      "worst_decile": {
+        "uniform": 91.3049664,
+        "greedy": 95.4522486,
+        "ucb": 55.6207512,
+        "thompson": 58.8713748,
+        "base": 49.9969922,
+        "window": 54.6424416,
+        "periodic": 56.2059993,
+        "cut_only": 48.4658972,
+        "adaptive": 48.4958247
+      },
+      "gain_vs": {
+        "uniform": {
+          "gain": 43.63045,
+          "se": 0.2839278,
+          "band": [
+            42.863845,
+            44.3970551
+          ],
+          "wins": 160,
+          "losses": 0,
+          "ties": 0
+        },
+        "greedy": {
+          "gain": 23.7319462,
+          "se": 1.0464804,
+          "band": [
+            20.9064492,
+            26.5574431
+          ],
+          "wins": 159,
+          "losses": 1,
+          "ties": 0
+        },
+        "ucb": {
+          "gain": 7.4421574,
+          "se": 0.2679901,
+          "band": [
+            6.7185841,
+            8.1657307
+          ],
+          "wins": 157,
+          "losses": 3,
+          "ties": 0
+        },
+        "thompson": {
+          "gain": 8.7342769,
+          "se": 0.3550303,
+          "band": [
+            7.7756951,
+            9.6928587
+          ],
+          "wins": 155,
+          "losses": 5,
+          "ties": 0
+        },
+        "base": {
+          "gain": -1.7566643,
+          "se": 0.2808857,
+          "band": [
+            -2.5150556,
+            -0.998273
+          ],
+          "wins": 42,
+          "losses": 118,
+          "ties": 0
+        },
+        "window": {
+          "gain": 6.0066412,
+          "se": 0.2126076,
+          "band": [
+            5.4326007,
+            6.5806816
+          ],
+          "wins": 156,
+          "losses": 4,
+          "ties": 0
+        },
+        "periodic": {
+          "gain": 5.9016708,
+          "se": 0.2707973,
+          "band": [
+            5.170518,
+            6.6328235
+          ],
+          "wins": 157,
+          "losses": 3,
+          "ties": 0
+        },
+        "cut_only": {
+          "gain": -0.4693442,
+          "se": 0.1434629,
+          "band": [
+            -0.8566939,
+            -0.0819945
+          ],
+          "wins": 65,
+          "losses": 95,
+          "ties": 0
+        }
+      }
+    },
+    "1": {
+      "loss": {
+        "uniform": 86.9730074,
+        "greedy": 67.0745035,
+        "ucb": 50.7847148,
+        "thompson": 52.0768342,
+        "base": 41.585893,
+        "window": 49.3491985,
+        "periodic": 49.2442281,
+        "cut_only": 43.8119319,
+        "adaptive": 44.2803907
+      },
+      "worst_decile": {
+        "uniform": 91.3049664,
+        "greedy": 95.4522486,
+        "ucb": 55.6207512,
+        "thompson": 58.8713748,
+        "base": 49.9969922,
+        "window": 54.6424416,
+        "periodic": 56.2059993,
+        "cut_only": 49.442043,
+        "adaptive": 49.4793664
+      },
+      "gain_vs": {
+        "uniform": {
+          "gain": 42.6926167,
+          "se": 0.2851326,
+          "band": [
+            41.9227587,
+            43.4624747
+          ],
+          "wins": 160,
+          "losses": 0,
+          "ties": 0
+        },
+        "greedy": {
+          "gain": 22.7941128,
+          "se": 1.0468254,
+          "band": [
+            19.9676843,
+            25.6205413
+          ],
+          "wins": 159,
+          "losses": 1,
+          "ties": 0
+        },
+        "ucb": {
+          "gain": 6.5043241,
+          "se": 0.2692897,
+          "band": [
+            5.7772418,
+            7.2314063
+          ],
+          "wins": 155,
+          "losses": 5,
+          "ties": 0
+        },
+        "thompson": {
+          "gain": 7.7964436,
+          "se": 0.3559573,
+          "band": [
+            6.835359,
+            8.7575282
+          ],
+          "wins": 152,
+          "losses": 8,
+          "ties": 0
+        },
+        "base": {
+          "gain": -2.6944977,
+          "se": 0.281775,
+          "band": [
+            -3.4552901,
+            -1.9337052
+          ],
+          "wins": 30,
+          "losses": 130,
+          "ties": 0
+        },
+        "window": {
+          "gain": 5.0688078,
+          "se": 0.2136032,
+          "band": [
+            4.4920792,
+            5.6455365
+          ],
+          "wins": 152,
+          "losses": 8,
+          "ties": 0
+        },
+        "periodic": {
+          "gain": 4.9638374,
+          "se": 0.2722808,
+          "band": [
+            4.2286793,
+            5.6989956
+          ],
+          "wins": 152,
+          "losses": 8,
+          "ties": 0
+        },
+        "cut_only": {
+          "gain": -0.4684588,
+          "se": 0.1438765,
+          "band": [
+            -0.8569253,
+            -0.0799923
+          ],
+          "wins": 65,
+          "losses": 95,
+          "ties": 0
+        }
+      }
+    },
+    "5": {
+      "loss": {
+        "uniform": 86.9730074,
+        "greedy": 67.0745035,
+        "ucb": 50.7847148,
+        "thompson": 52.0768342,
+        "base": 41.585893,
+        "window": 49.3491985,
+        "periodic": 49.2442281,
+        "cut_only": 47.5668069,
+        "adaptive": 48.031724
+      },
+      "worst_decile": {
+        "uniform": 91.3049664,
+        "greedy": 95.4522486,
+        "ucb": 55.6207512,
+        "thompson": 58.8713748,
+        "base": 49.9969922,
+        "window": 54.6424416,
+        "periodic": 56.2059993,
+        "cut_only": 53.3466264,
+        "adaptive": 53.4337249
+      },
+      "gain_vs": {
+        "uniform": {
+          "gain": 38.9412833,
+          "se": 0.2906344,
+          "band": [
+            38.1565704,
+            39.7259963
+          ],
+          "wins": 160,
+          "losses": 0,
+          "ties": 0
+        },
+        "greedy": {
+          "gain": 19.0427795,
+          "se": 1.0484072,
+          "band": [
+            16.21208,
+            21.873479
+          ],
+          "wins": 156,
+          "losses": 4,
+          "ties": 0
+        },
+        "ucb": {
+          "gain": 2.7529907,
+          "se": 0.2752006,
+          "band": [
+            2.0099491,
+            3.4960324
+          ],
+          "wins": 128,
+          "losses": 32,
+          "ties": 0
+        },
+        "thompson": {
+          "gain": 4.0451102,
+          "se": 0.3602321,
+          "band": [
+            3.0724835,
+            5.017737
+          ],
+          "wins": 132,
+          "losses": 28,
+          "ties": 0
+        },
+        "base": {
+          "gain": -6.445831,
+          "se": 0.286049,
+          "band": [
+            -7.2181634,
+            -5.6734986
+          ],
+          "wins": 9,
+          "losses": 151,
+          "ties": 0
+        },
+        "window": {
+          "gain": 1.3174745,
+          "se": 0.2185158,
+          "band": [
+            0.7274819,
+            1.9074671
+          ],
+          "wins": 112,
+          "losses": 48,
+          "ties": 0
+        },
+        "periodic": {
+          "gain": 1.2125041,
+          "se": 0.2788993,
+          "band": [
+            0.4594759,
+            1.9655323
+          ],
+          "wins": 102,
+          "losses": 58,
+          "ties": 0
+        },
+        "cut_only": {
+          "gain": -0.4649171,
+          "se": 0.1462549,
+          "band": [
+            -0.8598053,
+            -0.0700289
+          ],
+          "wins": 63,
+          "losses": 97,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "shifted": {
+    "loss": {
+      "uniform": 97.7438613,
+      "greedy": 95.9788234,
+      "ucb": 72.8420245,
+      "thompson": 86.0633249,
+      "base": 75.1059567,
+      "window": 81.504542,
+      "periodic": 78.0702732,
+      "cut_only": 81.0953897,
+      "adaptive": 81.318625
+    },
+    "worst_decile": {
+      "uniform": 102.410931,
+      "greedy": 123.7014622,
+      "ucb": 78.1292439,
+      "thompson": 92.415615,
+      "base": 85.5607705,
+      "window": 88.0529304,
+      "periodic": 85.2275851,
+      "cut_only": 87.627928,
+      "adaptive": 87.5307064
+    },
+    "gain_vs": {
+      "uniform": {
+        "gain": 16.4252363,
+        "se": 0.3558628,
+        "band": [
+          15.4644067,
+          17.386066
+        ],
+        "wins": 160,
+        "losses": 0,
+        "ties": 0
+      },
+      "greedy": {
+        "gain": 14.6601984,
+        "se": 1.2355781,
+        "band": [
+          11.3241374,
+          17.9962594
+        ],
+        "wins": 131,
+        "losses": 29,
+        "ties": 0
+      },
+      "ucb": {
+        "gain": -8.4766005,
+        "se": 0.3479001,
+        "band": [
+          -9.4159307,
+          -7.5372703
+        ],
+        "wins": 3,
+        "losses": 157,
+        "ties": 0
+      },
+      "thompson": {
+        "gain": 4.7446999,
+        "se": 0.3999745,
+        "band": [
+          3.6647689,
+          5.8246309
+        ],
+        "wins": 134,
+        "losses": 26,
+        "ties": 0
+      },
+      "base": {
+        "gain": -6.2126683,
+        "se": 0.3439443,
+        "band": [
+          -7.141318,
+          -5.2840186
+        ],
+        "wins": 12,
+        "losses": 148,
+        "ties": 0
+      },
+      "window": {
+        "gain": 0.185917,
+        "se": 0.3466705,
+        "band": [
+          -0.7500935,
+          1.1219275
+        ],
+        "wins": 85,
+        "losses": 75,
+        "ties": 0
+      },
+      "periodic": {
+        "gain": -3.2483518,
+        "se": 0.3667845,
+        "band": [
+          -4.2386701,
+          -2.2580335
+        ],
+        "wins": 40,
+        "losses": 120,
+        "ties": 0
+      },
+      "cut_only": {
+        "gain": -0.2232354,
+        "se": 0.2466228,
+        "band": [
+          -0.8891171,
+          0.4426463
+        ],
+        "wins": 77,
+        "losses": 83,
+        "ties": 0
+      }
+    }
+  },
+  "scenarios": {
+    "stable": {
+      "loss": {
+        "uniform": 111.94625,
+        "greedy": 40.0753125,
+        "ucb": 35.145,
+        "thompson": 10.4559375,
+        "base": 8.515625,
+        "window": 24.4190625,
+        "periodic": 25.6875,
+        "cut_only": 10.930625,
+        "adaptive": 11.4715625
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 111.94625,
+          "reward": 144.825,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 40.0753125,
+          "reward": 215.88125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 35.145,
+          "reward": 221.28125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 10.4559375,
+          "reward": 245.6375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 8.515625,
+          "reward": 247.66875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 24.4190625,
+          "reward": 232.0125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 25.6875,
+          "reward": 230.60625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 10.19625,
+          "reward": 245.84375,
+          "inspections": 32.59375,
+          "changes": 0.4125,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 10.7384375,
+          "reward": 245.25625,
+          "inspections": 32.59375,
+          "changes": 0.40625,
+          "recovery": 12.5,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "base",
+      "gap_to_best": 2.9559375,
+      "vs_reference": {
+        "gain": -2.9559375,
+        "se": 0.4738835,
+        "band": [
+          -4.2354229,
+          -1.6764521
+        ],
+        "wins": 1,
+        "losses": 159,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -2.9559375,
+        "se": 0.4738835,
+        "band": [
+          -4.2354229,
+          -1.6764521
+        ],
+        "wins": 1,
+        "losses": 159,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.5409375,
+        "se": 0.2705888,
+        "band": [
+          -1.2715273,
+          0.1896523
+        ],
+        "wins": 14,
+        "losses": 26,
+        "ties": 120
+      }
+    },
+    "null": {
+      "loss": {
+        "uniform": 0.0,
+        "greedy": 0.0,
+        "ucb": 0.0,
+        "thompson": 0.0,
+        "base": 0.0,
+        "window": 0.0,
+        "periodic": 0.0,
+        "cut_only": 1.06825,
+        "adaptive": 1.091875
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 0.0,
+          "reward": 160.375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 0.0,
+          "reward": 161.24375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 0.0,
+          "reward": 161.325,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 0.0,
+          "reward": 160.1375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 0.0,
+          "reward": 161.53125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 0.0,
+          "reward": 160.2625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 0.0,
+          "reward": 160.39375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 0.0,
+          "reward": 160.5125,
+          "inspections": 30.7875,
+          "changes": 2.2625,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 0.0,
+          "reward": 160.23125,
+          "inspections": 30.65625,
+          "changes": 2.39375,
+          "recovery": 70.75,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "uniform",
+      "gap_to_best": 1.091875,
+      "vs_reference": {
+        "gain": -1.091875,
+        "se": 0.0173217,
+        "band": [
+          -1.1386436,
+          -1.0451064
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -1.091875,
+        "se": 0.0173217,
+        "band": [
+          -1.1386436,
+          -1.0451064
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.023625,
+        "se": 0.0164641,
+        "band": [
+          -0.068078,
+          0.020828
+        ],
+        "wins": 37,
+        "losses": 51,
+        "ties": 72
+      }
+    },
+    "rare": {
+      "loss": {
+        "uniform": 8.9507875,
+        "greedy": 4.7017125,
+        "ucb": 8.4868063,
+        "thompson": 6.5567875,
+        "base": 7.5603437,
+        "window": 8.213375,
+        "periodic": 8.1940062,
+        "cut_only": 8.2271063,
+        "adaptive": 8.2293188
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 8.9507875,
+          "reward": 6.75625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 4.7017125,
+          "reward": 11.3,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 8.4868063,
+          "reward": 7.20625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 6.5567875,
+          "reward": 9.39375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 7.5603437,
+          "reward": 8.11875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 8.213375,
+          "reward": 7.6125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 8.1940062,
+          "reward": 7.5875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 7.5637313,
+          "reward": 8.1,
+          "inspections": 32.98125,
+          "changes": 0.01875,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 7.5646938,
+          "reward": 8.1,
+          "inspections": 32.98125,
+          "changes": 0.025,
+          "recovery": 0.55,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "greedy",
+      "gap_to_best": 3.5276063,
+      "vs_reference": {
+        "gain": -0.668975,
+        "se": 0.0088506,
+        "band": [
+          -0.6928717,
+          -0.6450783
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -0.668975,
+        "se": 0.0088506,
+        "band": [
+          -0.6928717,
+          -0.6450783
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.0022125,
+        "se": 0.0027799,
+        "band": [
+          -0.0097182,
+          0.0052932
+        ],
+        "wins": 2,
+        "losses": 1,
+        "ties": 157
+      }
+    },
+    "switch": {
+      "loss": {
+        "uniform": 112.103125,
+        "greedy": 107.413125,
+        "ucb": 42.2428125,
+        "thompson": 71.7271875,
+        "base": 35.31125,
+        "window": 29.72125,
+        "periodic": 25.6384375,
+        "cut_only": 23.4683125,
+        "adaptive": 24.81075
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 112.103125,
+          "reward": 144.2,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 107.413125,
+          "reward": 148.5125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 42.2428125,
+          "reward": 213.875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 71.7271875,
+          "reward": 184.8375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 35.31125,
+          "reward": 221.3125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 29.72125,
+          "reward": 227.3125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 25.6384375,
+          "reward": 230.76875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 22.3684375,
+          "reward": 234.18125,
+          "inspections": 30.55625,
+          "changes": 2.44375,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 23.699375,
+          "reward": 232.56875,
+          "inspections": 30.50625,
+          "changes": 2.50625,
+          "recovery": 63.65,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "periodic",
+      "gap_to_best": -0.8276875,
+      "vs_reference": {
+        "gain": 10.5005,
+        "se": 1.6122877,
+        "band": [
+          6.1473231,
+          14.8536769
+        ],
+        "wins": 102,
+        "losses": 58,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": 10.5005,
+        "se": 1.6122877,
+        "band": [
+          6.1473231,
+          14.8536769
+        ],
+        "wins": 102,
+        "losses": 58,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -1.3424375,
+        "se": 0.4316558,
+        "band": [
+          -2.5079081,
+          -0.1769669
+        ],
+        "wins": 65,
+        "losses": 90,
+        "ties": 5
+      }
+    },
+    "drift": {
+      "loss": {
+        "uniform": 60.2624882,
+        "greedy": 56.5667045,
+        "ucb": 34.5338333,
+        "thompson": 41.5167859,
+        "base": 28.1534973,
+        "window": 24.7657572,
+        "periodic": 24.0014185,
+        "cut_only": 22.9698891,
+        "adaptive": 25.0559318
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 60.2624882,
+          "reward": 144.9125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 56.5667045,
+          "reward": 148.10625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 34.5338333,
+          "reward": 170.65625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 41.5167859,
+          "reward": 163.1125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 28.1534973,
+          "reward": 176.20625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 24.7657572,
+          "reward": 179.46875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 24.0014185,
+          "reward": 180.7375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 21.8370141,
+          "reward": 182.36875,
+          "inspections": 30.45625,
+          "changes": 2.61875,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 23.9413068,
+          "reward": 181.10625,
+          "inspections": 30.54375,
+          "changes": 2.51875,
+          "recovery": 73.65,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "periodic",
+      "gap_to_best": 1.0545133,
+      "vs_reference": {
+        "gain": 3.0975654,
+        "se": 1.2891149,
+        "band": [
+          -0.3830447,
+          6.5781756
+        ],
+        "wins": 87,
+        "losses": 73,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": 3.0975654,
+        "se": 1.2891149,
+        "band": [
+          -0.3830447,
+          6.5781756
+        ],
+        "wins": 87,
+        "losses": 73,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -2.0860427,
+        "se": 0.7967986,
+        "band": [
+          -4.2373989,
+          0.0653135
+        ],
+        "wins": 70,
+        "losses": 90,
+        "ties": 0
+      }
+    },
+    "pulse": {
+      "loss": {
+        "uniform": 112.4225,
+        "greedy": 108.7371875,
+        "ucb": 55.89625,
+        "thompson": 104.269375,
+        "base": 58.7921875,
+        "window": 84.935625,
+        "periodic": 60.6625,
+        "cut_only": 91.47125,
+        "adaptive": 91.487625
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 112.4225,
+          "reward": 144.2625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 108.7371875,
+          "reward": 146.93125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 55.89625,
+          "reward": 200.5,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 104.269375,
+          "reward": 151.9,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 58.7921875,
+          "reward": 197.31875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 84.935625,
+          "reward": 171.4625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 60.6625,
+          "reward": 195.2,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 89.785,
+          "reward": 166.75,
+          "inspections": 27.5625,
+          "changes": 5.675,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 89.814375,
+          "reward": 166.01875,
+          "inspections": 27.6,
+          "changes": 5.60625,
+          "recovery": 152.8,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "ucb",
+      "gap_to_best": 35.591375,
+      "vs_reference": {
+        "gain": -32.6954375,
+        "se": 1.4292894,
+        "band": [
+          -36.5545189,
+          -28.8363561
+        ],
+        "wins": 6,
+        "losses": 154,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -32.6954375,
+        "se": 1.4292894,
+        "band": [
+          -36.5545189,
+          -28.8363561
+        ],
+        "wins": 6,
+        "losses": 154,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.016375,
+        "se": 1.1815694,
+        "band": [
+          -3.2066125,
+          3.1738625
+        ],
+        "wins": 76,
+        "losses": 84,
+        "ties": 0
+      }
+    },
+    "slow_best": {
+      "loss": {
+        "uniform": 111.94625,
+        "greedy": 5.134375,
+        "ucb": 35.81125,
+        "thompson": 16.8940625,
+        "base": 12.280625,
+        "window": 35.48625,
+        "periodic": 45.6465625,
+        "cut_only": 13.384375,
+        "adaptive": 13.573125
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 111.94625,
+          "reward": 144.825,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 5.134375,
+          "reward": 251.03125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 35.81125,
+          "reward": 219.8875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 16.8940625,
+          "reward": 238.89375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 12.280625,
+          "reward": 243.9375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 35.48625,
+          "reward": 220.7625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 45.6465625,
+          "reward": 211.00625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 12.7075,
+          "reward": 243.475,
+          "inspections": 32.90625,
+          "changes": 0.09375,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 12.89625,
+          "reward": 243.325,
+          "inspections": 32.90625,
+          "changes": 0.09375,
+          "recovery": 3.0,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "greedy",
+      "gap_to_best": 8.43875,
+      "vs_reference": {
+        "gain": -1.2925,
+        "se": 0.1714277,
+        "band": [
+          -1.7553548,
+          -0.8296452
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -1.2925,
+        "se": 0.1714277,
+        "band": [
+          -1.7553548,
+          -0.8296452
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.18875,
+        "se": 0.0706467,
+        "band": [
+          -0.379496,
+          0.001996
+        ],
+        "wins": 1,
+        "losses": 13,
+        "ties": 146
+      }
+    },
+    "slow_worst": {
+      "loss": {
+        "uniform": 111.94625,
+        "greedy": 58.141875,
+        "ucb": 53.550625,
+        "thompson": 16.598125,
+        "base": 12.8115625,
+        "window": 45.27625,
+        "periodic": 43.77375,
+        "cut_only": 17.9491875,
+        "adaptive": 17.86975
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 111.94625,
+          "reward": 144.825,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 58.141875,
+          "reward": 198.9625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 53.550625,
+          "reward": 202.5625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 16.598125,
+          "reward": 239.375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 12.8115625,
+          "reward": 243.3625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 45.27625,
+          "reward": 211.1,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 43.77375,
+          "reward": 212.73125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 17.2034375,
+          "reward": 238.90625,
+          "inspections": 32.5375,
+          "changes": 0.475,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 17.134375,
+          "reward": 239.03125,
+          "inspections": 32.58125,
+          "changes": 0.41875,
+          "recovery": 12.9,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "base",
+      "gap_to_best": 5.0581875,
+      "vs_reference": {
+        "gain": -5.0581875,
+        "se": 0.7471385,
+        "band": [
+          -7.0754615,
+          -3.0409135
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -5.0581875,
+        "se": 0.7471385,
+        "band": [
+          -7.0754615,
+          -3.0409135
+        ],
+        "wins": 0,
+        "losses": 160,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": 0.0794375,
+        "se": 0.3995896,
+        "band": [
+          -0.9994545,
+          1.1583295
+        ],
+        "wins": 11,
+        "losses": 27,
+        "ties": 122
+      }
+    },
+    "blackout": {
+      "loss": {
+        "uniform": 112.103125,
+        "greedy": 104.4728125,
+        "ucb": 65.9746875,
+        "thompson": 52.08125,
+        "base": 23.6740625,
+        "window": 31.2740625,
+        "periodic": 46.88875,
+        "cut_only": 20.2573125,
+        "adaptive": 20.977875
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 112.103125,
+          "reward": 144.2,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 104.4728125,
+          "reward": 151.375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 65.9746875,
+          "reward": 190.7875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 52.08125,
+          "reward": 204.64375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 23.6740625,
+          "reward": 232.925,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 31.2740625,
+          "reward": 225.375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 46.88875,
+          "reward": 209.63125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 19.3903125,
+          "reward": 237.26875,
+          "inspections": 31.85,
+          "changes": 1.15,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 20.1175,
+          "reward": 235.8375,
+          "inspections": 31.89375,
+          "changes": 1.1125,
+          "recovery": 35.0,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "base",
+      "gap_to_best": -2.6961875,
+      "vs_reference": {
+        "gain": 2.6961875,
+        "se": 1.2074651,
+        "band": [
+          -0.5639683,
+          5.9563433
+        ],
+        "wins": 72,
+        "losses": 88,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": 2.6961875,
+        "se": 1.2074651,
+        "band": [
+          -0.5639683,
+          5.9563433
+        ],
+        "wins": 72,
+        "losses": 88,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -0.7205625,
+        "se": 0.4553483,
+        "band": [
+          -1.950003,
+          0.508878
+        ],
+        "wins": 46,
+        "losses": 73,
+        "ties": 41
+      }
+    },
+    "censor": {
+      "loss": {
+        "uniform": 111.94625,
+        "greedy": 104.0240625,
+        "ucb": 71.216875,
+        "thompson": 90.779375,
+        "base": 98.985625,
+        "window": 99.335625,
+        "periodic": 100.593125,
+        "cut_only": 100.2335625,
+        "adaptive": 100.5384375
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 111.94625,
+          "reward": 144.825,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 104.0240625,
+          "reward": 152.45625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 71.216875,
+          "reward": 185.70625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 90.779375,
+          "reward": 166.05625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 98.985625,
+          "reward": 158.3875,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 99.335625,
+          "reward": 157.375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 100.593125,
+          "reward": 155.5125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 99.2840625,
+          "reward": 157.31875,
+          "inspections": 31.4125,
+          "changes": 1.60625,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 99.5940625,
+          "reward": 157.65,
+          "inspections": 31.46875,
+          "changes": 1.575,
+          "recovery": 47.35,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "ucb",
+      "gap_to_best": 29.3215625,
+      "vs_reference": {
+        "gain": -1.5528125,
+        "se": 0.6466269,
+        "band": [
+          -3.2987051,
+          0.1930801
+        ],
+        "wins": 39,
+        "losses": 120,
+        "ties": 1
+      },
+      "vs_base": {
+        "gain": -1.5528125,
+        "se": 0.6466269,
+        "band": [
+          -3.2987051,
+          0.1930801
+        ],
+        "wins": 39,
+        "losses": 120,
+        "ties": 1
+      },
+      "vs_cut_only": {
+        "gain": -0.304875,
+        "se": 0.5225511,
+        "band": [
+          -1.7157629,
+          1.1060129
+        ],
+        "wins": 53,
+        "losses": 59,
+        "ties": 48
+      }
+    },
+    "proxy": {
+      "loss": {
+        "uniform": 111.94625,
+        "greedy": 190.7925,
+        "ucb": 179.6421875,
+        "thompson": 199.0871875,
+        "base": 201.6203125,
+        "window": 188.86375,
+        "periodic": 188.259375,
+        "cut_only": 200.7151875,
+        "adaptive": 200.08275
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 111.94625,
+          "reward": 144.825,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "greedy": {
+          "regret": 190.7925,
+          "reward": 65.38125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "ucb": {
+          "regret": 179.6421875,
+          "reward": 76.9625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "thompson": {
+          "regret": 199.0871875,
+          "reward": 57.525,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "base": {
+          "regret": 201.6203125,
+          "reward": 54.575,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "window": {
+          "regret": 188.86375,
+          "reward": 67.575,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "periodic": {
+          "regret": 188.259375,
+          "reward": 68.38125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "cut_only": {
+          "regret": 199.9684375,
+          "reward": 56.30625,
+          "inspections": 32.525,
+          "changes": 0.48125,
+          "recovery": 0.0,
+          "abstentions": 0.0
+        },
+        "adaptive": {
+          "regret": 199.335,
+          "reward": 56.925,
+          "inspections": 32.5125,
+          "changes": 0.4875,
+          "recovery": 14.5,
+          "abstentions": 0.0
+        }
+      },
+      "best_fixed": "uniform",
+      "gap_to_best": 88.1365,
+      "vs_reference": {
+        "gain": 1.5375625,
+        "se": 0.3380776,
+        "band": [
+          0.6247531,
+          2.4503719
+        ],
+        "wins": 43,
+        "losses": 117,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": 1.5375625,
+        "se": 0.3380776,
+        "band": [
+          0.6247531,
+          2.4503719
+        ],
+        "wins": 43,
+        "losses": 117,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": 0.6324375,
+        "se": 0.173324,
+        "band": [
+          0.1644626,
+          1.1004124
+        ],
+        "wins": 33,
+        "losses": 10,
+        "ties": 117
+      }
+    },
+    "veto": {
+      "loss": {
+        "uniform": 78.1028125,
+        "greedy": 24.834375,
+        "ucb": 26.91625,
+        "thompson": 14.9559375,
+        "base": 11.325625,
+        "window": 19.899375,
+        "periodic": 21.5853125,
+        "cut_only": 15.068125,
+        "adaptive": 16.1756875
+      },
+      "metrics": {
+        "uniform": {
+          "regret": 78.1028125,
+          "reward": 118.79375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "greedy": {
+          "regret": 24.834375,
+          "reward": 171.69375,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "ucb": {
+          "regret": 26.91625,
+          "reward": 169.60625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "thompson": {
+          "regret": 14.9559375,
+          "reward": 181.65,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "base": {
+          "regret": 11.325625,
+          "reward": 185.2125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "window": {
+          "regret": 19.899375,
+          "reward": 176.20625,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "periodic": {
+          "regret": 21.5853125,
+          "reward": 174.68125,
+          "inspections": 0.0,
+          "changes": 0.0,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "cut_only": {
+          "regret": 14.174375,
+          "reward": 182.25625,
+          "inspections": 31.75,
+          "changes": 1.29375,
+          "recovery": 0.0,
+          "abstentions": 19.0
+        },
+        "adaptive": {
+          "regret": 15.2753125,
+          "reward": 181.31875,
+          "inspections": 31.70625,
+          "changes": 1.33125,
+          "recovery": 39.2,
+          "abstentions": 19.0
+        }
+      },
+      "best_fixed": "base",
+      "gap_to_best": 4.8500625,
+      "vs_reference": {
+        "gain": -4.8500625,
+        "se": 0.3930336,
+        "band": [
+          -5.9112533,
+          -3.7888717
+        ],
+        "wins": 6,
+        "losses": 154,
+        "ties": 0
+      },
+      "vs_base": {
+        "gain": -4.8500625,
+        "se": 0.3930336,
+        "band": [
+          -5.9112533,
+          -3.7888717
+        ],
+        "wins": 6,
+        "losses": 154,
+        "ties": 0
+      },
+      "vs_cut_only": {
+        "gain": -1.1075625,
+        "se": 0.2614332,
+        "band": [
+          -1.8134322,
+          -0.4016928
+        ],
+        "wins": 21,
+        "losses": 86,
+        "ties": 53
+      }
+    }
+  },
+  "worst_mean": {
+    "uniform": 112.4225,
+    "greedy": 190.7925,
+    "ucb": 179.6421875,
+    "thompson": 199.0871875,
+    "base": 201.6203125,
+    "window": 188.86375,
+    "periodic": 188.259375,
+    "cut_only": 200.7151875,
+    "adaptive": 200.08275
+  },
+  "worst_paired": {
+    "seed": 74014,
+    "scenario": "pulse",
+    "gap": 76.77
+  },
+  "checks": {
+    "gain": false,
+    "families": false,
+    "shift": false,
+    "eligibility": true
+  },
+  "promote": false
+}

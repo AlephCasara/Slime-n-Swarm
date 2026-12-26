@@ -34,3 +34,40 @@ Desenvolvimento com sementes de 61000 a 61007. Teste final com 128 sementes de 6
 A média principal pondera igualmente as seis famílias dentro de cada bloco. No teste de mudança de distribuição, reponderar as mesmas famílias com pesos 1, 1, 1, 1, 4 e 4. Essa troca simula maior incidência de problemas ruidosos e armadilhas, sem criar réplicas independentes. Relatar por preço o ganho líquido pareado do seletor contra cada controle e o arrependimento frente ao teto. Bandas simultâneas aproximadas para os quatro contrastes primários usam ±2,50 erros padrão das diferenças por bloco. As outras comparações são diagnósticas. Publicar também perdas extremas, roteamento e esgotamento.
 
 Declarar superioridade apenas se, a 0,01 por unidade, o limite inferior do ganho médio principal superar 0,02 ponto contra **cada** controle, se a média sob mudança não for inferior à de nenhum controle e se nenhuma família perder mais de 0,20 ponto em média para seu melhor controle fixo. As margens são decisões de projeto. Nenhum ajuste de regra no teste final. Exigir sempre respeito ao orçamento, rejeição de permissões inválidas e cobrança das buscas esgotadas.
+
+## Diagnóstico posterior à comparação congelada
+
+No teste primário, o seletor e a ablação por tamanho tiveram a mesma utilidade média antes de cobrar a computação. A armadilha com quatro sensores exibiu arrependimento baixo contra o teto retrospectivo dos controles, apesar da complementaridade conhecida. Isso motivou verificar a suficiência do próprio teto. Antes de calcular o diagnóstico, fixamos uma única intervenção adicional nas mesmas 128 instâncias da armadilha. Remover o sensor que responde como moeda justa e rodar o controlador novamente sem modificar a regra. Comparar o valor de ambos os planos contra o ótimo sem teto e sem preço computacional, calculado analiticamente pela paridade dos três bits. O sinal extra é independente do estado e consome taxa positiva. Seu descarte preserva o ótimo. Esta análise causal pareada sobre entradas sintéticas não será usada para alterar o veredito nem tratada como nova validação.
+
+## Resultado
+
+**A regra por tamanho venceu o seletor completo ao preço primário.** Em 768 instâncias organizadas em 128 blocos, os dois obtiveram 5,97748 de utilidade média após taxas de consulta e antes de cobrar planejamento. O seletor poupou 1,46354 unidade de busca por caso, porém gastou duas unidades adicionais para escolher o método. Descontado esse custo a 0,01 ponto por unidade, ficou 0,00536 ponto atrás. A banda do contraste se manteve abaixo de zero. O sinal da diferença depende da convenção de custo. Com as rotas fixas, o equilíbrio frente a `size` ocorreria se a sobrecarga adicional caísse para 1,46354 unidade.
+
+| Controle | Ganho líquido do seletor | Banda aproximada | Blocos melhores / iguais / piores |
+|---|---:|---:|---:|
+| Ação imediata | +0,90603 | +0,81923 a +0,99283 | 128 / 0 / 0 |
+| Um passo | +0,45508 | +0,38917 a +0,52098 | 116 / 0 / 12 |
+| Busca com poda | +0,49677 | +0,44748 a +0,54605 | 128 / 0 / 0 |
+| Só tamanho | −0,00536 | −0,00811 a −0,00262 | 11 / 3 / 114 |
+
+Com mudança nos pesos, a diferença média frente a `size` caiu para −0,01268. A pior diferença média por família contra o melhor controle fixo foi −0,11 na armadilha. Apenas esse último critério passou. A política escolheu ação imediata em 158 instâncias, um passo em 372 e busca com poda em 238. Esgotou o teto três vezes, contra 267 vezes da busca fixa com poda. Uma busca mais barata por instância pode render melhor quando existe risco de perder toda a tentativa ao ultrapassar o limite.
+
+| Preço por unidade | Ação imediata | Um passo | Busca com poda | Só tamanho | Seletor | Teto retrospectivo |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | 4,743 | 5,377 | 5,716 | 5,977 | 5,977 | 5,978 |
+| 0,01 | 4,723 | 5,174 | 5,132 | 5,634 | 5,629 | 5,710 |
+| 0,05 | 4,643 | 4,362 | 2,795 | 4,261 | 4,369 | 4,966 |
+| 0,20 | 4,343 | 1,319 | −5,968 | −0,890 | 1,956 | 4,356 |
+
+O teto representa um seletor retrospectivo restrito aos controles. Pode esconder uma falha compartilhada. Na armadilha, o sensor irrelevante eleva o número de consultas de três para quatro. A estimativa salta de 27 para 81 estados e o seletor troca a busca com poda pela regra de um passo, incapaz de aproveitar a paridade. O arrependimento líquido médio frente ao teto dos controles foi de apenas 0,11. No diagnóstico posterior, 124 das 128 soluções ficaram aquém do ótimo sem restrição de busca, com perda média de **3,33594 pontos antes do custo computacional**. A simples remoção da moeda fechou essa lacuna em todos os casos. Após cobrar a busca, a remoção melhorou 119 casos, com ganho líquido médio de 2,62594 no conjunto e pior variação de −0,71. A intervenção não cobra pelo diagnóstico de irrelevância. Ela é uma explicação da quebra, não uma nova política avaliada em dados independentes.
+
+Não há evidência de superioridade do seletor completo sobre o melhor controle simples neste gerador. As ponderações e preços são sintéticos, e os blocos são o nível de replicação. A próxima hipótese é filtrar consultas constantes antes de estimar o tamanho, cobrar a própria filtragem e testar com novas famílias, inclusive sinais quase constantes.
+
+## Reprodução
+
+O módulo [portfolio.py](../slime/portfolio.py) importa apenas [decision.py](../slime/decision.py) e a biblioteca padrão. A chamada pública `run(problem, price, policy="adaptive", max_states=32)` aceita preço inteiro ou fração exata e devolve plano, método escolhido, esgotamento, trabalho e valor líquido. O [relatório](../reports/portfolio.json) inclui preços, custo e sementes para recuperar os piores exemplos. Os [testes](../tests/test_portfolio.py) verificam permissões, cobrança, integração das árvores sem usar o posterior do solucionador, identidade entre lote e chamada isolada e sensibilidade ao sensor extra.
+
+```sh
+python3 -m unittest tests.test_portfolio
+python3 -m slime.portfolio
+```
